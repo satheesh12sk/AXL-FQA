@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help Center — Frequently Asked Questions</title>
+  <meta name="description" content="AXL Program Help Center: answers to frequently asked questions and troubleshooting steps.">
+  <link rel="icon" type="image/png" href="assets/icons/axl-logo.png">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content" data-i18n="skip_to_content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="Home">
+        <img class="brand-logo" src="assets/icons/axl-logo.png" alt="AXL — Assisted Language and Math Learning" width="747" height="615">
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="site_title">Help Center</span>
+          <span class="brand-subtitle" data-i18n="site_subtitle">Frequently Asked Questions</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link" href="#/" data-i18n="nav_home">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="search-band" id="search-band">
+    <div class="container search-inner">
+      <h1 class="hero-title" data-i18n="hero_title">How can we help you?</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">Search for an issue, error message or keyword, or browse the categories below.</p>
+      <form class="search-form" role="search" id="search-form">
+        <label for="search-input" class="visually-hidden" data-i18n="search_label">Search FAQs</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search-input" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="search_placeholder" placeholder="Type your problem here">
+        <button type="button" class="search-clear" id="search-clear" hidden data-i18n-aria="clear_search" aria-label="Clear search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+      <div class="lang-row">
+        <span class="lang-row-label" data-i18n="choose_language">Choose language</span>
+        <div class="lang-chips" id="lang-chips" role="group" data-i18n-aria="choose_language" aria-label="Choose language"></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="content" class="container main" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_text">AXL Program — Help Center</span>
+      <span class="draft-notice" id="draft-notice" hidden></span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button type="button" class="lightbox-close" id="lightbox-close" data-i18n-aria="close" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <noscript><p class="container">This Help Center needs JavaScript enabled.</p></noscript>
+  <script src="js/sheet.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

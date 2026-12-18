@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "language": "hi",
+    "language_name": "हिन्दी",
+    "translation_status": "draft",
+    "translation_note": "Draft translation prepared from the English source. Needs review by a native speaker before release. Technical terms, button names and on-screen error messages are intentionally kept in English."
+  },
+  "ui": {
+    "skip_to_content": "मुख्य सामग्री पर जाएँ",
+    "site_title": "सहायता केंद्र",
+    "site_subtitle": "अक्सर पूछे जाने वाले प्रश्न",
+    "nav_home": "होम",
+    "nav_all_questions": "सभी समस्याएँ",
+    "language_label": "भाषा",
+    "hero_title": "हम आपकी कैसे मदद कर सकते हैं?",
+    "hero_subtitle": "अपनी समस्या नीचे लिखें, या उस चित्र पर टैप करें जो आपकी स्क्रीन जैसा दिखता है।",
+    "search_label": "FAQ खोजें",
+    "search_placeholder": "अपनी समस्या यहाँ लिखें",
+    "clear_search": "खोज हटाएँ",
+    "browse_categories": "विषय के अनुसार समस्याएँ",
+    "frequently_accessed": "सबसे आम समस्याएँ",
+    "view_all_questions": "सभी समस्याएँ देखें",
+    "question_count_one": "{n} समस्या",
+    "question_count_other": "{n} समस्याएँ",
+    "search_results_for": "“{q}” के लिए खोज परिणाम",
+    "result_count_one": "{n} परिणाम",
+    "result_count_other": "{n} परिणाम",
+    "no_results_title": "इस खोज के लिए कोई समस्या नहीं मिली",
+    "no_results_hint": "“microphone” या “screen” जैसा छोटा शब्द आज़माएँ, या नीचे कोई विषय चुनें।",
+    "label_error_message": "स्क्रीन पर दिखने वाला संदेश",
+    "open_in_new_tab": "नए टैब में खुलता है",
+    "enlarge_image": "बड़ा देखने के लिए टैप करें",
+    "close": "बंद करें",
+    "copy_link": "शेयर करने के लिए लिंक कॉपी करें",
+    "link_copied": "लिंक कॉपी हो गया",
+    "not_translated": "अभी अनुवाद नहीं हुआ — अंग्रेज़ी में दिखाया गया है",
+    "translation_draft_notice": "इस भाषा के अनुवाद ड्राफ़्ट हैं और उनकी समीक्षा बाकी है।",
+    "page_not_found": "पेज नहीं मिला",
+    "back_to_home": "सहायता केंद्र पर वापस जाएँ",
+    "load_error": "FAQ सामग्री लोड नहीं हो सकी। कृपया पेज रीफ़्रेश करें।",
+    "footer_text": "AXL प्रोग्राम — सहायता केंद्र",
+    "choose_language": "भाषा चुनें",
+    "find_by_picture": "आपकी स्क्रीन पर क्या दिख रहा है?",
+    "find_by_picture_hint": "उस चित्र पर टैप करें जो आपकी स्क्रीन जैसा दिखता है।",
+    "back": "वापस",
+    "label_problem": "समस्या",
+    "label_screen": "क्या आपकी स्क्रीन ऐसी दिख रही है?",
+    "label_fix": "इसे कैसे ठीक करें",
+    "steps_hint": "हर चरण पूरा होने पर उस पर टैप करें।",
+    "step_done": "पूरा हुआ",
+    "all_steps_done": "सभी चरण पूरे हो गए! देखें कि समस्या ठीक हुई या नहीं।",
+    "watch_video": "वीडियो देखें",
+    "open_guide": "गाइड खोलें",
+    "related": "इस विषय की अन्य समस्याएँ",
+    "listen": "सुनें",
+    "stop_listening": "रोकें",
+    "label_reference": "संदर्भ संख्या",
+    "step_word": "चरण",
+    "listen_unavailable": "इस डिवाइस में अभी {lang} आवाज़ नहीं है, इसलिए यह पेज पढ़कर नहीं सुनाया जा सकता।",
+    "listen_help_android": "Android फ़ोन पर: Settings खोलें, “Text-to-speech” खोजें, “Speech Services by Google” चुनें, “Install voice data” पर टैप करें और {lang} डाउनलोड करें। फिर यह पेज दोबारा खोलें।",
+    "listen_help_computer": "कंप्यूटर पर: यह पेज Microsoft Edge में खोलें, उसमें {lang} आवाज़ें पहले से होती हैं (इंटरनेट ज़रूरी है)।",
+    "video_hint": "चरण-दर-चरण दिखाता है कि इसे कैसे ठीक करें"
+  },
+  "categories": {
+    "microphone": {
+      "name": "माइक्रोफ़ोन की समस्याएँ",
+      "description": "माइक्रोफ़ोन जाँच विफल होती है, या माइक्रोफ़ोन काम नहीं करता"
+    },
+    "loading": {
+      "name": "एरर या खाली स्क्रीन",
+      "description": "“Something went wrong”, खाली सफ़ेद स्क्रीन, या स्कूल समय वाली स्क्रीन"
+    },
+    "onboarding": {
+      "name": "छात्रों को जोड़ना",
+      "description": "HM पोर्टल में प्रधानाध्यापक छात्रों को कैसे जोड़ें"
+    },
+    "display": {
+      "name": "स्क्रीन कटी हुई है",
+      "description": "स्क्रीन के हिस्से या बटन पूरे नहीं दिख रहे"
+    },
+    "connectivity": {
+      "name": "इंटरनेट और लॉगिन की समस्याएँ",
+      "description": "“Couldn't connect right now” और बिना इंटरनेट लॉगिन करने पर आने वाले एरर"
+    }
+  },
+  "faqs": [
+    {
+      "faq_id": "FAQ_001",
+      "category": "microphone",
+      "question": "माइक्रोफ़ोन डायग्नोस्टिक काम नहीं कर रहा (एप्लिकेशन स्तर)",
+      "simple_title": "ऐप में माइक्रोफ़ोन जाँच विफल हो रही है",
+      "issue": "एप्लिकेशन के अंदर माइक्रोफ़ोन डायग्नोस्टिक जाँच में विफल हो रहा है।",
+      "resolution": [
+        "Google Chrome खोलें और ब्राउज़र के ऊपरी-बाएँ/ऊपरी-दाएँ कोने में Settings (⋮ या गियर आइकन) पर क्लिक करें।",
+        "Privacy and Security > Site Settings पर जाएँ, और एप्लिकेशन/साइट के लिए माइक्रोफ़ोन अनुमतियाँ रीसेट करें।",
+        "ब्राउज़र को रीलोड करें, एप्लिकेशन को फिर से खोलें, और पूछे जाने पर माइक्रोफ़ोन एक्सेस के लिए Allow पर क्लिक करें।"
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-Reset",
+          "url": "https://drive.google.com/file/d/1mguLP2x6jvS9CPsosFS7b7U-xbmnodSp/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-001-microphone-permission.png",
+          "caption": "स्क्रीनशॉट: “We need permission to hear you! Please allow microphone access.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_002",
+      "category": "loading",
+      "question": "एप्लिकेशन के कार्य समय के दौरान फ़ॉलबैक स्क्रीन दिखाई देती है",
+      "simple_title": "स्कूल के समय में ही “Available during school hours” स्क्रीन दिख रही है",
+      "issue": "निर्धारित कार्य समय के भीतर होने के बावजूद एप्लिकेशन फ़ॉलबैक स्क्रीन दिखाता है।",
+      "resolution": [
+        "डिवाइस पर सिस्टम की तारीख और समय की सेटिंग्स जाँचें।",
+        "सुनिश्चित करें कि टाइम ज़ोन UTC नहीं, बल्कि IST (Indian Standard Time) पर सेट है।",
+        "सिस्टम का समय उसी के अनुसार ठीक/सिंक करें और एप्लिकेशन को फिर से शुरू करें।"
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Timestamp",
+          "url": "https://drive.google.com/file/d/1cZw1LqFQNzi0MKN4rresTjM6grzySoV5/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-002-fallback-screen.png",
+          "caption": "स्क्रीनशॉट: फ़ॉलबैक स्क्रीन — “Available during school hours”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_003",
+      "category": "microphone",
+      "question": "माइक्रोफ़ोन काम नहीं कर रहा (सिस्टम स्तर)",
+      "simple_title": "कंप्यूटर में माइक्रोफ़ोन काम नहीं कर रहा",
+      "issue": "ऑपरेटिंग सिस्टम स्तर पर (एप्लिकेशन के बाहर) माइक्रोफ़ोन काम नहीं कर रहा है।",
+      "resolution": [
+        "System/Sound Settings खोलें और माइक्रोफ़ोन कॉन्फ़िगरेशन जाँचें।",
+        "यदि मौजूदा माइक्रोफ़ोन काम नहीं कर रहा है, तो किसी दूसरे इनपुट डिवाइस/सेटिंग पर स्विच करें और फिर से जाँचें।",
+        "एप्लिकेशन को फिर से खोलने से पहले, माइक्रोफ़ोन सही ढंग से काम कर रहा है यह पुष्टि करने के लिए माइक्रोफ़ोन टेस्ट (जैसे, Google's mic test tool के ज़रिए) चलाएँ।"
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-system",
+          "url": "https://drive.google.com/file/d/1siOELIVnZEV7sVYNWiPIbuA5f8aKNFi0/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-003-microphone-not-detected.png",
+          "caption": "स्क्रीनशॉट: “We can't hear you! Make sure your microphone is on.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_004",
+      "category": "onboarding",
+      "question": "छात्र को ऑनबोर्ड करना — HM (हेड मास्टर) पोर्टल",
+      "simple_title": "नया छात्र कैसे जोड़ें (HM पोर्टल)",
+      "issue": "HM पोर्टल के माध्यम से नए छात्र को कैसे ऑनबोर्ड करें/जोड़ें।",
+      "resolution": [
+        "लॉगिन पेज पर Admin Portal पर क्लिक करें।",
+        "लॉगिन करने के लिए UDISE ID और Password दर्ज करें।",
+        "Manual (Add Manually) पर क्लिक करें।",
+        {
+          "text": "छात्र का आवश्यक विवरण दर्ज करें:",
+          "substeps": [
+            "Student Name (छात्र का नाम)",
+            "Student ID (छात्र ID)",
+            "Grade (कक्षा)",
+            "Section (सेक्शन)"
+          ]
+        },
+        "Add पर क्लिक करें, फिर Submit पर क्लिक करें — छात्र सिस्टम में सफलतापूर्वक जोड़ दिया जाएगा।"
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Demo.mp4",
+          "url": "https://drive.google.com/file/d/1G2d6cosaagaQwHWUgwLBM5ZQaIiRSkj8/view?usp=drive_link"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_005",
+      "category": "display",
+      "question": "स्क्रीन रिज़ॉल्यूशन",
+      "simple_title": "स्क्रीन या बटन कटे हुए हैं",
+      "issue": "कुछ स्क्रीन रिज़ॉल्यूशन में, कुछ स्क्रीन और बटन कट जाते हैं या पूरी तरह दिखाई नहीं देते।",
+      "resolution": [
+        "ब्राउज़र को ज़ूम आउट करने और पेज का आकार छोटा करने के लिए Ctrl + - का उपयोग करें।",
+        "वैकल्पिक रूप से, ब्राउज़र ज़ूम को डिफ़ॉल्ट स्तर पर रीसेट करने के लिए Ctrl + 0 का उपयोग करें।",
+        "स्क्रीन रिज़ॉल्यूशन के अनुसार ब्राउज़र ज़ूम को समायोजित करें ताकि सारी सामग्री और बटन पूरी तरह दिखाई दें।"
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Screen-resolution",
+          "url": "https://drive.google.com/file/d/1hhsy0RoasXhOkl2J7xgj3jEq8nV9fNFy/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-005-screen-resolution.png",
+          "caption": "स्क्रीनशॉट: कुछ स्क्रीन रिज़ॉल्यूशन पर स्क्रीन की सामग्री कट जाना"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_006",
+      "category": "loading",
+      "question": "“Something went wrong” एरर",
+      "simple_title": "“Something went wrong” स्क्रीन",
+      "issue": "एप्लिकेशन एक्सेस करते समय “Something went wrong” स्क्रीन दिखाई देती है और एप्लिकेशन ठीक से लोड नहीं होता।",
+      "error_message": "Something went wrong.",
+      "resolution": [
+        "एप्लिकेशन को Chrome में खोलें।",
+        "एड्रेस बार के बाईं ओर, वेबसाइट के पते के पास मौजूद site settings आइकन पर क्लिक करें।",
+        "Cookies and site data पर क्लिक करें।",
+        "Manage on-device site data पर या साइट डेटा हटाने के विकल्प पर क्लिक करें।",
+        "एप्लिकेशन से संबंधित cookies/site data हटाएँ।",
+        "मौजूदा एप्लिकेशन टैब बंद करें।",
+        "एप्लिकेशन को नए Chrome टैब में फिर से खोलें।",
+        "फिर से लॉगिन करें और जाँचें कि एप्लिकेशन ठीक से लोड हो रहा है या नहीं।"
+      ],
+      "additional_steps": {
+        "title": "यदि समस्या अभी भी बनी रहती है — हार्ड रीफ़्रेश करें:",
+        "steps": [
+          "कीबोर्ड पर Ctrl + Shift + R दबाएँ।",
+          "इससे एप्लिकेशन रीलोड होगा और नवीनतम फ़ाइलें प्राप्त होंगी।"
+        ]
+      },
+      "references": [
+        {
+          "type": "video",
+          "label": "Something went wrong",
+          "url": "https://drive.google.com/file/d/1t2r1la276hT0q4O3WeSYYn4jLB2xoc3l/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-006-something-went-wrong.png",
+          "caption": "स्क्रीनशॉट: “Something went wrong.” एरर स्क्रीन"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_007",
+      "category": "connectivity",
+      "question": "“Couldn't connect right now” एरर",
+      "simple_title": "“Couldn't connect right now” संदेश",
+      "issue": "एप्लिकेशन एक्सेस करते समय “Couldn't connect right now” संदेश दिखाई देता है, जिसका अर्थ है कि एप्लिकेशन इंटरनेट/सर्वर से कनेक्ट नहीं हो पा रहा है।",
+      "error_message": "Couldn't connect right now",
+      "resolution": [
+        "जाँचें कि डिवाइस एक स्थिर इंटरनेट कनेक्शन से जुड़ा है या नहीं।",
+        "इंटरनेट कनेक्शन की पुष्टि करने के लिए Google जैसी कोई दूसरी वेबसाइट खोलें।",
+        "यदि इंटरनेट कनेक्शन काम कर रहा है, तो एप्लिकेशन स्क्रीन पर “Try Again” पर क्लिक करें।",
+        "यदि समस्या बनी रहती है, तो Ctrl + R का उपयोग करके पेज रीफ़्रेश करें।",
+        "यदि फिर भी लोड नहीं होता, तो किसी दूसरे नेटवर्क (उदाहरण के लिए, मोबाइल हॉटस्पॉट) पर स्विच करें और फिर से कोशिश करें।",
+        "यदि एप्लिकेशन दूसरे नेटवर्क पर काम करता है, तो समस्या को नेटवर्क/कनेक्टिविटी समस्या के रूप में रिपोर्ट करें।"
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-007-couldnt-connect.jpg",
+          "caption": "स्क्रीनशॉट: “Couldn't connect right now” एरर स्क्रीन"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_008",
+      "category": "loading",
+      "question": "खाली/सफ़ेद स्क्रीन",
+      "simple_title": "खाली सफ़ेद स्क्रीन",
+      "issue": "वेबसाइट खोलने के बाद एप्लिकेशन खाली/सफ़ेद स्क्रीन दिखाता है, और पेज की सामग्री लोड नहीं होती।",
+      "resolution_title": "Chrome ब्राउज़र का कैश साफ़ करें",
+      "resolution": [
+        "कंप्यूटर पर Google Chrome खोलें।",
+        "ऊपरी-दाएँ कोने में तीन-बिंदु मेनू (⋮) पर क्लिक करें।",
+        "Settings चुनें।",
+        "Privacy and security → Delete browsing data पर जाएँ।",
+        "Cached images and files चुनें।",
+        "Delete data पर क्लिक करें।",
+        "Chrome बंद करें और फिर से खोलें।",
+        "एप्लिकेशन को फिर से खोलें।"
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-008-blank-screen.jpg",
+          "caption": "स्क्रीनशॉट: वेबसाइट खोलने के बाद खाली/सफ़ेद स्क्रीन"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_009",
+      "category": "display",
+      "question": "स्क्रीन रिज़ॉल्यूशन",
+      "simple_title": "मॉनिटर पर स्क्रीन या बटन कटे हुए हैं",
+      "issue": "कुछ स्क्रीन रिज़ॉल्यूशन में, कुछ स्क्रीन और बटन कट जाते हैं या पूरी तरह दिखाई नहीं देते।",
+      "resolution": [
+        "ब्राउज़र को ज़ूम आउट करने और पेज का आकार छोटा करने के लिए Ctrl + - का उपयोग करें।",
+        "वैकल्पिक रूप से, ब्राउज़र ज़ूम को डिफ़ॉल्ट स्तर पर रीसेट करने के लिए Ctrl + 0 का उपयोग करें।",
+        "स्क्रीन रिज़ॉल्यूशन के अनुसार ब्राउज़र ज़ूम को समायोजित करें ताकि सारी सामग्री और बटन पूरी तरह दिखाई दें।"
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-009-screen-resolution.jpg",
+          "caption": "फ़ोटो: मॉनिटर पर स्क्रीन की सामग्री और बटन कटे हुए"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_010",
+      "category": "onboarding",
+      "question": "छात्र ऑनबोर्डिंग चरण — हेडमास्टर",
+      "simple_title": "छात्रों को कैसे जोड़ें — प्रधानाध्यापकों के लिए गाइड",
+      "issue": "शिक्षकों को यह पता नहीं है कि ऑनबोर्डिंग पोर्टल में छात्रों को कैसे जोड़ें।",
+      "resolution": [],
+      "references": [
+        {
+          "type": "document",
+          "label": "How to Add Students – Telangana (for Headmasters)",
+          "url": "https://docs.google.com/document/d/1M0rsNVCK1VrfFL0NrDSko2uH2aG6-5aB4Z9ay6SFEUs/edit?tab=t.0#heading=h.bzqx4m5wk0vl"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_011",
+      "category": "connectivity",
+      "question": "Something went wrong (लॉगिन पर सिक्योरिटी वेरिफ़िकेशन एरर)",
+      "simple_title": "लॉगिन करते समय सुरक्षा जाँच (security verification) एरर",
+      "issue": "सक्रिय इंटरनेट कनेक्शन के बिना लॉगिन करने का प्रयास करने पर, एप्लिकेशन निम्न एरर दिखाता है:",
+      "error_message": "Oops! Something went wrong with the security verification...!",
+      "resolution": [
+        "जाँचें कि डिवाइस में सक्रिय इंटरनेट कनेक्शन है या नहीं।",
+        "यदि डिवाइस इंटरनेट से कनेक्ट नहीं है, तो उसे किसी स्थिर Wi-Fi या मोबाइल नेटवर्क से कनेक्ट करें।",
+        "एप्लिकेशन पेज रीफ़्रेश करें।",
+        "फिर से लॉगिन करने का प्रयास करें।"
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-011-security-verification.png",
+          "caption": "स्क्रीनशॉट: लॉगिन पेज पर “Oops! Something went wrong with the security verification...!” संदेश"
+        }
+      ]
+    }
+  ]
+}

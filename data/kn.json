@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "language": "kn",
+    "language_name": "ಕನ್ನಡ",
+    "translation_status": "draft",
+    "translation_note": "Draft translation prepared from the English source. Needs review by a native speaker before release. Technical terms, button names and on-screen error messages are intentionally kept in English."
+  },
+  "ui": {
+    "skip_to_content": "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ",
+    "site_title": "ಸಹಾಯ ಕೇಂದ್ರ",
+    "site_subtitle": "ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು",
+    "nav_home": "ಮುಖಪುಟ",
+    "nav_all_questions": "ಎಲ್ಲಾ ಸಮಸ್ಯೆಗಳು",
+    "language_label": "ಭಾಷೆ",
+    "hero_title": "ನಾವು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?",
+    "hero_subtitle": "ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ಕೆಳಗೆ ಟೈಪ್ ಮಾಡಿ, ಅಥವಾ ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನಂತೆ ಕಾಣುವ ಚಿತ್ರವನ್ನು ಒತ್ತಿ.",
+    "search_label": "FAQ ಗಳನ್ನು ಹುಡುಕಿ",
+    "search_placeholder": "ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ಇಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ",
+    "clear_search": "ಹುಡುಕಾಟ ತೆರವುಗೊಳಿಸಿ",
+    "browse_categories": "ವಿಷಯವಾರು ಸಮಸ್ಯೆಗಳು",
+    "frequently_accessed": "ಹೆಚ್ಚಾಗಿ ಬರುವ ಸಮಸ್ಯೆಗಳು",
+    "view_all_questions": "ಎಲ್ಲಾ ಸಮಸ್ಯೆಗಳನ್ನು ನೋಡಿ",
+    "question_count_one": "{n} ಸಮಸ್ಯೆ",
+    "question_count_other": "{n} ಸಮಸ್ಯೆಗಳು",
+    "search_results_for": "“{q}” ಗಾಗಿ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳು",
+    "result_count_one": "{n} ಫಲಿತಾಂಶ",
+    "result_count_other": "{n} ಫಲಿತಾಂಶಗಳು",
+    "no_results_title": "ಈ ಹುಡುಕಾಟಕ್ಕೆ ಯಾವುದೇ ಸಮಸ್ಯೆ ಸಿಗಲಿಲ್ಲ",
+    "no_results_hint": "“microphone” ಅಥವಾ “screen” ನಂತಹ ಚಿಕ್ಕ ಪದವನ್ನು ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಕೆಳಗೆ ಒಂದು ವಿಷಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+    "label_error_message": "ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಕಾಣುವ ಸಂದೇಶ",
+    "open_in_new_tab": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ",
+    "enlarge_image": "ದೊಡ್ಡದಾಗಿ ನೋಡಲು ಒತ್ತಿ",
+    "close": "ಮುಚ್ಚಿ",
+    "copy_link": "ಹಂಚಿಕೊಳ್ಳಲು ಲಿಂಕ್ ನಕಲಿಸಿ",
+    "link_copied": "ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ",
+    "not_translated": "ಇನ್ನೂ ಅನುವಾದಿಸಿಲ್ಲ — ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ತೋರಿಸಲಾಗಿದೆ",
+    "translation_draft_notice": "ಈ ಭಾಷೆಯ ಅನುವಾದಗಳು ಕರಡು ರೂಪದಲ್ಲಿವೆ, ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ.",
+    "page_not_found": "ಪುಟ ಕಂಡುಬಂದಿಲ್ಲ",
+    "back_to_home": "ಸಹಾಯ ಕೇಂದ್ರಕ್ಕೆ ಹಿಂತಿರುಗಿ",
+    "load_error": "FAQ ವಿಷಯವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.",
+    "footer_text": "AXL ಕಾರ್ಯಕ್ರಮ — ಸಹಾಯ ಕೇಂದ್ರ",
+    "choose_language": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "find_by_picture": "ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಏನು ಕಾಣುತ್ತಿದೆ?",
+    "find_by_picture_hint": "ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನಂತೆ ಕಾಣುವ ಚಿತ್ರವನ್ನು ಒತ್ತಿ.",
+    "back": "ಹಿಂದೆ",
+    "label_problem": "ಸಮಸ್ಯೆ",
+    "label_screen": "ನಿಮ್ಮ ಸ್ಕ್ರೀನ್ ಹೀಗೆ ಕಾಣುತ್ತಿದೆಯೇ?",
+    "label_fix": "ಸರಿಪಡಿಸುವುದು ಹೇಗೆ",
+    "steps_hint": "ಪ್ರತಿ ಹಂತ ಮುಗಿದ ನಂತರ ಅದನ್ನು ಒತ್ತಿ.",
+    "step_done": "ಮುಗಿದಿದೆ",
+    "all_steps_done": "ಎಲ್ಲಾ ಹಂತಗಳು ಮುಗಿದಿವೆ! ಸಮಸ್ಯೆ ಬಗೆಹರಿದಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+    "watch_video": "ವೀಡಿಯೊ ನೋಡಿ",
+    "open_guide": "ಮಾರ್ಗದರ್ಶಿ ತೆರೆಯಿರಿ",
+    "related": "ಈ ವಿಷಯದ ಇತರ ಸಮಸ್ಯೆಗಳು",
+    "listen": "ಕೇಳಿ",
+    "stop_listening": "ನಿಲ್ಲಿಸಿ",
+    "label_reference": "ಉಲ್ಲೇಖ ಸಂಖ್ಯೆ",
+    "step_word": "ಹಂತ",
+    "listen_unavailable": "ಈ ಸಾಧನದಲ್ಲಿ ಇನ್ನೂ {lang} ಧ್ವನಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಈ ಪುಟವನ್ನು ಓದಿ ಹೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "listen_help_android": "Android ಫೋನ್‌ನಲ್ಲಿ: Settings ತೆರೆಯಿರಿ, “Text-to-speech” ಎಂದು ಹುಡುಕಿ, “Speech Services by Google” ಆಯ್ಕೆಮಾಡಿ, “Install voice data” ಒತ್ತಿ {lang} ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ನಂತರ ಈ ಪುಟವನ್ನು ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ.",
+    "listen_help_computer": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ: ಈ ಪುಟವನ್ನು Microsoft Edge ನಲ್ಲಿ ತೆರೆಯಿರಿ, ಅದರಲ್ಲಿ {lang} ಧ್ವನಿಗಳಿವೆ (ಇಂಟರ್ನೆಟ್ ಬೇಕು).",
+    "video_hint": "ಹಂತ ಹಂತವಾಗಿ ಹೇಗೆ ಸರಿಪಡಿಸುವುದು ಎಂದು ತೋರಿಸುತ್ತದೆ"
+  },
+  "categories": {
+    "microphone": {
+      "name": "ಮೈಕ್ರೊಫೋನ್ ಸಮಸ್ಯೆಗಳು",
+      "description": "ಮೈಕ್ರೊಫೋನ್ ಪರೀಕ್ಷೆ ವಿಫಲವಾಗುತ್ತದೆ, ಅಥವಾ ಮೈಕ್ರೊಫೋನ್ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ"
+    },
+    "loading": {
+      "name": "ದೋಷ ಅಥವಾ ಖಾಲಿ ಸ್ಕ್ರೀನ್",
+      "description": "“Something went wrong”, ಖಾಲಿ ಬಿಳಿ ಸ್ಕ್ರೀನ್, ಅಥವಾ ಶಾಲಾ ಸಮಯದ ಸ್ಕ್ರೀನ್"
+    },
+    "onboarding": {
+      "name": "ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಸೇರಿಸುವುದು",
+      "description": "HM ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮುಖ್ಯಶಿಕ್ಷಕರು ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೇಗೆ ಸೇರಿಸಬೇಕು"
+    },
+    "display": {
+      "name": "ಸ್ಕ್ರೀನ್ ಕತ್ತರಿಸಿದಂತಿದೆ",
+      "description": "ಸ್ಕ್ರೀನ್‌ನ ಭಾಗಗಳು ಅಥವಾ ಬಟನ್‌ಗಳು ಪೂರ್ಣವಾಗಿ ಕಾಣುತ್ತಿಲ್ಲ"
+    },
+    "connectivity": {
+      "name": "ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಲಾಗಿನ್ ಸಮಸ್ಯೆಗಳು",
+      "description": "“Couldn't connect right now” ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ಲಾಗಿನ್ ದೋಷಗಳು"
+    }
+  },
+  "faqs": [
+    {
+      "faq_id": "FAQ_001",
+      "category": "microphone",
+      "question": "ಮೈಕ್ರೊಫೋನ್ ಡಯಾಗ್ನಾಸ್ಟಿಕ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ (ಅಪ್ಲಿಕೇಶನ್ ಮಟ್ಟ)",
+      "simple_title": "ಆ್ಯಪ್‌ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಪರೀಕ್ಷೆ ವಿಫಲವಾಗುತ್ತಿದೆ",
+      "issue": "ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಡಯಾಗ್ನಾಸ್ಟಿಕ್ ಪರಿಶೀಲನೆಯಲ್ಲಿ ವಿಫಲವಾಗುತ್ತಿದೆ.",
+      "resolution": [
+        "Google Chrome ತೆರೆಯಿರಿ ಮತ್ತು ಬ್ರೌಸರ್‌ನ ಮೇಲಿನ-ಎಡ/ಮೇಲಿನ-ಬಲ ಮೂಲೆಯಲ್ಲಿರುವ Settings (⋮ ಅಥವಾ ಗೇರ್ ಐಕಾನ್) ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "Privacy and Security > Site Settings ಗೆ ಹೋಗಿ, ಅಪ್ಲಿಕೇಶನ್/ಸೈಟ್‌ಗಾಗಿ ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿಗಳನ್ನು ರೀಸೆಟ್ ಮಾಡಿ.",
+        "ಬ್ರೌಸರ್ ಅನ್ನು ರೀಲೋಡ್ ಮಾಡಿ, ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ; ಕೇಳಿದಾಗ ಮೈಕ್ರೊಫೋನ್ ಪ್ರವೇಶಕ್ಕಾಗಿ Allow ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-Reset",
+          "url": "https://drive.google.com/file/d/1mguLP2x6jvS9CPsosFS7b7U-xbmnodSp/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-001-microphone-permission.png",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: “We need permission to hear you! Please allow microphone access.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_002",
+      "category": "loading",
+      "question": "ಅಪ್ಲಿಕೇಶನ್ ಕಾರ್ಯ ಸಮಯದಲ್ಲಿ ಫಾಲ್‌ಬ್ಯಾಕ್ ಸ್ಕ್ರೀನ್ ಕಾಣಿಸುತ್ತಿದೆ",
+      "simple_title": "ಶಾಲಾ ಸಮಯದಲ್ಲೇ “Available during school hours” ಸ್ಕ್ರೀನ್ ಕಾಣುತ್ತಿದೆ",
+      "issue": "ನಿಗದಿತ ಕಾರ್ಯ ಸಮಯದೊಳಗೇ ಇದ್ದರೂ ಅಪ್ಲಿಕೇಶನ್ ಫಾಲ್‌ಬ್ಯಾಕ್ ಸ್ಕ್ರೀನ್ ತೋರಿಸುತ್ತಿದೆ.",
+      "resolution": [
+        "ಸಾಧನದಲ್ಲಿ ಸಿಸ್ಟಮ್ ದಿನಾಂಕ ಮತ್ತು ಸಮಯದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "ಟೈಮ್ ಝೋನ್ UTC ಅಲ್ಲ, IST (Indian Standard Time) ಗೆ ಹೊಂದಿಸಲಾಗಿದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಸಿಸ್ಟಮ್ ಸಮಯವನ್ನು ಅದಕ್ಕೆ ತಕ್ಕಂತೆ ಸರಿಪಡಿಸಿ/ಸಿಂಕ್ ಮಾಡಿ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Timestamp",
+          "url": "https://drive.google.com/file/d/1cZw1LqFQNzi0MKN4rresTjM6grzySoV5/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-002-fallback-screen.png",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: ಫಾಲ್‌ಬ್ಯಾಕ್ ಸ್ಕ್ರೀನ್ — “Available during school hours”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_003",
+      "category": "microphone",
+      "question": "ಮೈಕ್ರೊಫೋನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ (ಸಿಸ್ಟಮ್ ಮಟ್ಟ)",
+      "simple_title": "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ",
+      "issue": "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಮಟ್ಟದಲ್ಲಿ (ಅಪ್ಲಿಕೇಶನ್‌ನ ಹೊರಗೆ) ಮೈಕ್ರೊಫೋನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ.",
+      "resolution": [
+        "System/Sound Settings ತೆರೆಯಿರಿ ಮತ್ತು ಮೈಕ್ರೊಫೋನ್ ಕಾನ್ಫಿಗರೇಶನ್ ಪರಿಶೀಲಿಸಿ.",
+        "ಪ್ರಸ್ತುತ ಮೈಕ್ರೊಫೋನ್ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ, ಬೇರೆ ಇನ್‌ಪುಟ್ ಸಾಧನ/ಸೆಟ್ಟಿಂಗ್‌ಗೆ ಬದಲಿಸಿ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಮತ್ತೆ ತೆರೆಯುವ ಮೊದಲು, ಮೈಕ್ರೊಫೋನ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ ಎಂದು ಖಚಿತಪಡಿಸಲು ಮೈಕ್ರೊಫೋನ್ ಪರೀಕ್ಷೆ (ಉದಾ: Google's mic test tool ಮೂಲಕ) ನಡೆಸಿ."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-system",
+          "url": "https://drive.google.com/file/d/1siOELIVnZEV7sVYNWiPIbuA5f8aKNFi0/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-003-microphone-not-detected.png",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: “We can't hear you! Make sure your microphone is on.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_004",
+      "category": "onboarding",
+      "question": "ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಆನ್‌ಬೋರ್ಡ್ ಮಾಡುವುದು — HM (ಮುಖ್ಯ ಶಿಕ್ಷಕರ) ಪೋರ್ಟಲ್",
+      "simple_title": "ಹೊಸ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಸೇರಿಸುವುದು ಹೇಗೆ (HM ಪೋರ್ಟಲ್)",
+      "issue": "HM ಪೋರ್ಟಲ್ ಮೂಲಕ ಹೊಸ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಹೇಗೆ ಆನ್‌ಬೋರ್ಡ್ ಮಾಡುವುದು/ಸೇರಿಸುವುದು.",
+      "resolution": [
+        "ಲಾಗಿನ್ ಪುಟದಲ್ಲಿ Admin Portal ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "ಲಾಗಿನ್ ಆಗಲು UDISE ID ಮತ್ತು Password ನಮೂದಿಸಿ.",
+        "Manual (Add Manually) ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        {
+          "text": "ಅಗತ್ಯವಿರುವ ವಿದ್ಯಾರ್ಥಿ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ:",
+          "substeps": [
+            "Student Name (ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು)",
+            "Student ID (ವಿದ್ಯಾರ್ಥಿ ID)",
+            "Grade (ತರಗತಿ)",
+            "Section (ವಿಭಾಗ)"
+          ]
+        },
+        "Add ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ, ನಂತರ Submit ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ — ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಸಿಸ್ಟಮ್‌ಗೆ ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗುತ್ತದೆ."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Demo.mp4",
+          "url": "https://drive.google.com/file/d/1G2d6cosaagaQwHWUgwLBM5ZQaIiRSkj8/view?usp=drive_link"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_005",
+      "category": "display",
+      "question": "ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್",
+      "simple_title": "ಸ್ಕ್ರೀನ್ ಅಥವಾ ಬಟನ್‌ಗಳು ಕತ್ತರಿಸಿದಂತಿವೆ",
+      "issue": "ಕೆಲವು ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್‌ಗಳಲ್ಲಿ, ಕೆಲವು ಸ್ಕ್ರೀನ್‌ಗಳು ಮತ್ತು ಬಟನ್‌ಗಳು ಕತ್ತರಿಸಿಹೋಗುತ್ತಿವೆ ಅಥವಾ ಪೂರ್ತಿಯಾಗಿ ಕಾಣಿಸುತ್ತಿಲ್ಲ.",
+      "resolution": [
+        "ಬ್ರೌಸರ್ ಅನ್ನು ಝೂಮ್ ಔಟ್ ಮಾಡಿ ಪುಟದ ಗಾತ್ರವನ್ನು ಕಡಿಮೆ ಮಾಡಲು Ctrl + - ಬಳಸಿ.",
+        "ಪರ್ಯಾಯವಾಗಿ, ಬ್ರೌಸರ್ ಝೂಮ್ ಅನ್ನು ಡೀಫಾಲ್ಟ್ ಮಟ್ಟಕ್ಕೆ ರೀಸೆಟ್ ಮಾಡಲು Ctrl + 0 ಬಳಸಿ.",
+        "ಎಲ್ಲಾ ವಿಷಯ ಮತ್ತು ಬಟನ್‌ಗಳು ಪೂರ್ತಿಯಾಗಿ ಕಾಣಿಸುವಂತೆ ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್‌ಗೆ ಅನುಗುಣವಾಗಿ ಬ್ರೌಸರ್ ಝೂಮ್ ಅನ್ನು ಹೊಂದಿಸಿ."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Screen-resolution",
+          "url": "https://drive.google.com/file/d/1hhsy0RoasXhOkl2J7xgj3jEq8nV9fNFy/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-005-screen-resolution.png",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: ಕೆಲವು ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್‌ಗಳಲ್ಲಿ ಸ್ಕ್ರೀನ್ ವಿಷಯ ಕತ್ತರಿಸಿಹೋಗುವುದು"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_006",
+      "category": "loading",
+      "question": "“Something went wrong” ದೋಷ",
+      "simple_title": "“Something went wrong” ಸ್ಕ್ರೀನ್",
+      "issue": "ಅಪ್ಲಿಕೇಶನ್ ಬಳಸುವಾಗ “Something went wrong” ಸ್ಕ್ರೀನ್ ಕಾಣಿಸುತ್ತದೆ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಸರಿಯಾಗಿ ಲೋಡ್ ಆಗುವುದಿಲ್ಲ.",
+      "error_message": "Something went wrong.",
+      "resolution": [
+        "ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು Chrome ನಲ್ಲಿ ತೆರೆಯಿರಿ.",
+        "ಅಡ್ರೆಸ್ ಬಾರ್‌ನ ಎಡಭಾಗದಲ್ಲಿ, ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸದ ಪಕ್ಕದಲ್ಲಿರುವ site settings ಐಕಾನ್ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "Cookies and site data ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "Manage on-device site data ಅಥವಾ ಸೈಟ್ ಡೇಟಾವನ್ನು ಅಳಿಸುವ ಆಯ್ಕೆಯ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಸಂಬಂಧಿಸಿದ cookies/site data ಅನ್ನು ಅಳಿಸಿ.",
+        "ಪ್ರಸ್ತುತ ಅಪ್ಲಿಕೇಶನ್ ಟ್ಯಾಬ್ ಅನ್ನು ಮುಚ್ಚಿ.",
+        "ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಹೊಸ Chrome ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಮತ್ತೆ ತೆರೆಯಿರಿ.",
+        "ಮತ್ತೆ ಲಾಗಿನ್ ಆಗಿ, ಅಪ್ಲಿಕೇಶನ್ ಸರಿಯಾಗಿ ಲೋಡ್ ಆಗುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ."
+      ],
+      "additional_steps": {
+        "title": "ಸಮಸ್ಯೆ ಇನ್ನೂ ಮುಂದುವರಿದರೆ — ಹಾರ್ಡ್ ರಿಫ್ರೆಶ್ ಮಾಡಿ:",
+        "steps": [
+          "ಕೀಬೋರ್ಡ್‌ನಲ್ಲಿ Ctrl + Shift + R ಒತ್ತಿರಿ.",
+          "ಇದು ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ರೀಲೋಡ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಇತ್ತೀಚಿನ ಫೈಲ್‌ಗಳನ್ನು ಪಡೆಯುತ್ತದೆ."
+        ]
+      },
+      "references": [
+        {
+          "type": "video",
+          "label": "Something went wrong",
+          "url": "https://drive.google.com/file/d/1t2r1la276hT0q4O3WeSYYn4jLB2xoc3l/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-006-something-went-wrong.png",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: “Something went wrong.” ದೋಷ ಸ್ಕ್ರೀನ್"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_007",
+      "category": "connectivity",
+      "question": "“Couldn't connect right now” ದೋಷ",
+      "simple_title": "“Couldn't connect right now” ಸಂದೇಶ",
+      "issue": "ಅಪ್ಲಿಕೇಶನ್ ಬಳಸುವಾಗ “Couldn't connect right now” ಸಂದೇಶ ಕಾಣಿಸುತ್ತದೆ; ಅಂದರೆ ಅಪ್ಲಿಕೇಶನ್ ಇಂಟರ್ನೆಟ್/ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕ ಸಾಧಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ.",
+      "error_message": "Couldn't connect right now",
+      "resolution": [
+        "ಸಾಧನವು ಸ್ಥಿರವಾದ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕಕ್ಕೆ ಸಂಪರ್ಕಗೊಂಡಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+        "ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಖಚಿತಪಡಿಸಲು Google ನಂತಹ ಇನ್ನೊಂದು ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ.",
+        "ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದರೆ, ಅಪ್ಲಿಕೇಶನ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ “Try Again” ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ, Ctrl + R ಬಳಸಿ ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.",
+        "ಆಗಲೂ ಲೋಡ್ ಆಗದಿದ್ದರೆ, ಬೇರೆ ನೆಟ್‌ವರ್ಕ್‌ಗೆ (ಉದಾಹರಣೆಗೆ, ಮೊಬೈಲ್ ಹಾಟ್‌ಸ್ಪಾಟ್) ಬದಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+        "ಅಪ್ಲಿಕೇಶನ್ ಬೇರೆ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡಿದರೆ, ಸಮಸ್ಯೆಯನ್ನು ನೆಟ್‌ವರ್ಕ್/ಸಂಪರ್ಕ ಸಮಸ್ಯೆ ಎಂದು ವರದಿ ಮಾಡಿ."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-007-couldnt-connect.jpg",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: “Couldn't connect right now” ದೋಷ ಸ್ಕ್ರೀನ್"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_008",
+      "category": "loading",
+      "question": "ಖಾಲಿ/ಬಿಳಿ ಸ್ಕ್ರೀನ್",
+      "simple_title": "ಖಾಲಿ ಬಿಳಿ ಸ್ಕ್ರೀನ್",
+      "issue": "ವೆಬ್‌ಸೈಟ್ ತೆರೆದ ನಂತರ ಅಪ್ಲಿಕೇಶನ್ ಖಾಲಿ/ಬಿಳಿ ಸ್ಕ್ರೀನ್ ತೋರಿಸುತ್ತದೆ ಮತ್ತು ಪುಟದ ವಿಷಯ ಲೋಡ್ ಆಗುವುದಿಲ್ಲ.",
+      "resolution_title": "Chrome ಬ್ರೌಸರ್ ಕ್ಯಾಶ್ ತೆರವುಗೊಳಿಸಿ",
+      "resolution": [
+        "ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ Google Chrome ತೆರೆಯಿರಿ.",
+        "ಮೇಲಿನ-ಬಲ ಮೂಲೆಯಲ್ಲಿರುವ ಮೂರು-ಚುಕ್ಕೆಗಳ ಮೆನು (⋮) ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "Settings ಆಯ್ಕೆಮಾಡಿ.",
+        "Privacy and security → Delete browsing data ಗೆ ಹೋಗಿ.",
+        "Cached images and files ಆಯ್ಕೆಮಾಡಿ.",
+        "Delete data ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "Chrome ಅನ್ನು ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ.",
+        "ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-008-blank-screen.jpg",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: ವೆಬ್‌ಸೈಟ್ ತೆರೆದ ನಂತರ ಖಾಲಿ/ಬಿಳಿ ಸ್ಕ್ರೀನ್"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_009",
+      "category": "display",
+      "question": "ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್",
+      "simple_title": "ಮಾನಿಟರ್‌ನಲ್ಲಿ ಸ್ಕ್ರೀನ್ ಅಥವಾ ಬಟನ್‌ಗಳು ಕತ್ತರಿಸಿದಂತಿವೆ",
+      "issue": "ಕೆಲವು ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್‌ಗಳಲ್ಲಿ, ಕೆಲವು ಸ್ಕ್ರೀನ್‌ಗಳು ಮತ್ತು ಬಟನ್‌ಗಳು ಕತ್ತರಿಸಿಹೋಗುತ್ತಿವೆ ಅಥವಾ ಪೂರ್ತಿಯಾಗಿ ಕಾಣಿಸುತ್ತಿಲ್ಲ.",
+      "resolution": [
+        "ಬ್ರೌಸರ್ ಅನ್ನು ಝೂಮ್ ಔಟ್ ಮಾಡಿ ಪುಟದ ಗಾತ್ರವನ್ನು ಕಡಿಮೆ ಮಾಡಲು Ctrl + - ಬಳಸಿ.",
+        "ಪರ್ಯಾಯವಾಗಿ, ಬ್ರೌಸರ್ ಝೂಮ್ ಅನ್ನು ಡೀಫಾಲ್ಟ್ ಮಟ್ಟಕ್ಕೆ ರೀಸೆಟ್ ಮಾಡಲು Ctrl + 0 ಬಳಸಿ.",
+        "ಎಲ್ಲಾ ವಿಷಯ ಮತ್ತು ಬಟನ್‌ಗಳು ಪೂರ್ತಿಯಾಗಿ ಕಾಣಿಸುವಂತೆ ಸ್ಕ್ರೀನ್ ರೆಸಲ್ಯೂಶನ್‌ಗೆ ಅನುಗುಣವಾಗಿ ಬ್ರೌಸರ್ ಝೂಮ್ ಅನ್ನು ಹೊಂದಿಸಿ."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-009-screen-resolution.jpg",
+          "caption": "ಫೋಟೋ: ಮಾನಿಟರ್‌ನಲ್ಲಿ ಸ್ಕ್ರೀನ್ ವಿಷಯ ಮತ್ತು ಬಟನ್‌ಗಳು ಕತ್ತರಿಸಿಹೋಗಿರುವುದು"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_010",
+      "category": "onboarding",
+      "question": "ವಿದ್ಯಾರ್ಥಿ ಆನ್‌ಬೋರ್ಡಿಂಗ್ ಹಂತಗಳು — ಮುಖ್ಯ ಶಿಕ್ಷಕರು",
+      "simple_title": "ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಸೇರಿಸುವುದು ಹೇಗೆ — ಮುಖ್ಯಶಿಕ್ಷಕರಿಗೆ ಮಾರ್ಗದರ್ಶಿ",
+      "issue": "ಆನ್‌ಬೋರ್ಡಿಂಗ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೇಗೆ ಸೇರಿಸಬೇಕು ಎಂದು ಶಿಕ್ಷಕರಿಗೆ ತಿಳಿದಿಲ್ಲ.",
+      "resolution": [],
+      "references": [
+        {
+          "type": "document",
+          "label": "How to Add Students – Telangana (for Headmasters)",
+          "url": "https://docs.google.com/document/d/1M0rsNVCK1VrfFL0NrDSko2uH2aG6-5aB4Z9ay6SFEUs/edit?tab=t.0#heading=h.bzqx4m5wk0vl"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_011",
+      "category": "connectivity",
+      "question": "Something went wrong (ಲಾಗಿನ್‌ನಲ್ಲಿ ಸೆಕ್ಯೂರಿಟಿ ವೆರಿಫಿಕೇಶನ್ ದೋಷ)",
+      "simple_title": "ಲಾಗಿನ್ ಮಾಡುವಾಗ ಭದ್ರತಾ ಪರಿಶೀಲನೆ (security verification) ದೋಷ",
+      "issue": "ಸಕ್ರಿಯ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲದೆ ಲಾಗಿನ್ ಆಗಲು ಪ್ರಯತ್ನಿಸಿದಾಗ, ಅಪ್ಲಿಕೇಶನ್ ಈ ಕೆಳಗಿನ ದೋಷವನ್ನು ತೋರಿಸುತ್ತದೆ:",
+      "error_message": "Oops! Something went wrong with the security verification...!",
+      "resolution": [
+        "ಸಾಧನಕ್ಕೆ ಸಕ್ರಿಯ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+        "ಸಾಧನವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲದಿದ್ದರೆ, ಅದನ್ನು ಸ್ಥಿರವಾದ Wi-Fi ಅಥವಾ ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ.",
+        "ಅಪ್ಲಿಕೇಶನ್ ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.",
+        "ಮತ್ತೆ ಲಾಗಿನ್ ಆಗಲು ಪ್ರಯತ್ನಿಸಿ."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-011-security-verification.png",
+          "caption": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್: ಲಾಗಿನ್ ಪುಟದಲ್ಲಿ “Oops! Something went wrong with the security verification...!” ಸಂದೇಶ"
+        }
+      ]
+    }
+  ]
+}

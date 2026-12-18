@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "language": "te",
+    "language_name": "తెలుగు",
+    "translation_status": "draft",
+    "translation_note": "Draft translation prepared from the English source. Needs review by a native speaker before release. Technical terms, button names and on-screen error messages are intentionally kept in English."
+  },
+  "ui": {
+    "skip_to_content": "ప్రధాన విషయానికి వెళ్ళండి",
+    "site_title": "సహాయ కేంద్రం",
+    "site_subtitle": "తరచుగా అడిగే ప్రశ్నలు",
+    "nav_home": "హోమ్",
+    "nav_all_questions": "అన్ని సమస్యలు",
+    "language_label": "భాష",
+    "hero_title": "మేము మీకు ఎలా సహాయం చేయగలం?",
+    "hero_subtitle": "మీ సమస్యను క్రింద టైప్ చేయండి, లేదా మీ స్క్రీన్‌లా కనిపించే చిత్రాన్ని నొక్కండి.",
+    "search_label": "FAQలను వెతకండి",
+    "search_placeholder": "మీ సమస్యను ఇక్కడ టైప్ చేయండి",
+    "clear_search": "శోధనను తొలగించు",
+    "browse_categories": "విషయం వారీగా సమస్యలు",
+    "frequently_accessed": "ఎక్కువగా వచ్చే సమస్యలు",
+    "view_all_questions": "అన్ని సమస్యలు చూడండి",
+    "question_count_one": "{n} సమస్య",
+    "question_count_other": "{n} సమస్యలు",
+    "search_results_for": "“{q}” కోసం శోధన ఫలితాలు",
+    "result_count_one": "{n} ఫలితం",
+    "result_count_other": "{n} ఫలితాలు",
+    "no_results_title": "ఈ శోధనకు సమస్య ఏదీ కనబడలేదు",
+    "no_results_hint": "“microphone” లేదా “screen” వంటి చిన్న పదం ప్రయత్నించండి, లేదా క్రింద ఒక విషయాన్ని ఎంచుకోండి.",
+    "label_error_message": "స్క్రీన్‌పై కనిపించే సందేశం",
+    "open_in_new_tab": "కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది",
+    "enlarge_image": "పెద్దదిగా చూడటానికి నొక్కండి",
+    "close": "మూసివేయి",
+    "copy_link": "షేర్ చేయడానికి లింక్ కాపీ చేయండి",
+    "link_copied": "లింక్ కాపీ అయింది",
+    "not_translated": "ఇంకా అనువదించలేదు — ఇంగ్లీషులో చూపబడుతోంది",
+    "translation_draft_notice": "ఈ భాషలోని అనువాదాలు ముసాయిదా దశలో ఉన్నాయి, సమీక్ష పెండింగ్‌లో ఉంది.",
+    "page_not_found": "పేజీ కనబడలేదు",
+    "back_to_home": "సహాయ కేంద్రానికి తిరిగి వెళ్ళండి",
+    "load_error": "FAQ కంటెంట్‌ను లోడ్ చేయలేకపోయాము. దయచేసి పేజీని రిఫ్రెష్ చేయండి.",
+    "footer_text": "AXL ప్రోగ్రామ్ — సహాయ కేంద్రం",
+    "choose_language": "భాషను ఎంచుకోండి",
+    "find_by_picture": "మీ స్క్రీన్‌పై ఏమి కనిపిస్తోంది?",
+    "find_by_picture_hint": "మీ స్క్రీన్‌లా కనిపించే చిత్రాన్ని నొక్కండి.",
+    "back": "వెనుకకు",
+    "label_problem": "సమస్య",
+    "label_screen": "మీ స్క్రీన్ ఇలా కనిపిస్తోందా?",
+    "label_fix": "ఎలా సరిచేయాలి",
+    "steps_hint": "ప్రతి దశ పూర్తయిన తర్వాత దానిని నొక్కండి.",
+    "step_done": "పూర్తయింది",
+    "all_steps_done": "అన్ని దశలు పూర్తయ్యాయి! సమస్య పరిష్కారమైందో లేదో చూడండి.",
+    "watch_video": "వీడియో చూడండి",
+    "open_guide": "గైడ్ తెరవండి",
+    "related": "ఈ విషయంలో ఇతర సమస్యలు",
+    "listen": "వినండి",
+    "stop_listening": "ఆపండి",
+    "label_reference": "రిఫరెన్స్ నంబర్",
+    "step_word": "దశ",
+    "listen_unavailable": "ఈ పరికరంలో ఇంకా {lang} వాయిస్ లేదు, కాబట్టి ఈ పేజీని చదివి వినిపించలేము.",
+    "listen_help_android": "Android ఫోన్‌లో: Settings తెరిచి, “Text-to-speech” కోసం వెతకండి, “Speech Services by Google” ఎంచుకోండి, “Install voice data” నొక్కి {lang} డౌన్‌లోడ్ చేయండి. తర్వాత ఈ పేజీని మళ్ళీ లోడ్ చేయండి.",
+    "listen_help_computer": "కంప్యూటర్‌లో: ఈ పేజీని Microsoft Edge‌లో తెరవండి, అందులో {lang} వాయిస్‌లు ఉన్నాయి (ఇంటర్నెట్ అవసరం).",
+    "video_hint": "దశలవారీగా ఎలా సరిచేయాలో చూపిస్తుంది"
+  },
+  "categories": {
+    "microphone": {
+      "name": "మైక్రోఫోన్ సమస్యలు",
+      "description": "మైక్రోఫోన్ పరీక్ష విఫలమవుతుంది, లేదా మైక్రోఫోన్ పనిచేయదు"
+    },
+    "loading": {
+      "name": "ఎర్రర్ లేదా ఖాళీ స్క్రీన్",
+      "description": "“Something went wrong”, ఖాళీ తెల్లని స్క్రీన్, లేదా పాఠశాల సమయ స్క్రీన్"
+    },
+    "onboarding": {
+      "name": "విద్యార్థులను చేర్చడం",
+      "description": "HM పోర్టల్‌లో ప్రధానోపాధ్యాయులు విద్యార్థులను ఎలా చేర్చాలి"
+    },
+    "display": {
+      "name": "స్క్రీన్ కత్తిరించబడింది",
+      "description": "స్క్రీన్ భాగాలు లేదా బటన్లు పూర్తిగా కనిపించడం లేదు"
+    },
+    "connectivity": {
+      "name": "ఇంటర్నెట్ మరియు లాగిన్ సమస్యలు",
+      "description": "“Couldn't connect right now” మరియు ఇంటర్నెట్ లేకుండా లాగిన్ ఎర్రర్‌లు"
+    }
+  },
+  "faqs": [
+    {
+      "faq_id": "FAQ_001",
+      "category": "microphone",
+      "question": "మైక్రోఫోన్ డయాగ్నస్టిక్ పనిచేయడం లేదు (అప్లికేషన్ స్థాయి)",
+      "simple_title": "యాప్‌లో మైక్రోఫోన్ పరీక్ష విఫలమవుతోంది",
+      "issue": "అప్లికేషన్‌లో మైక్రోఫోన్ డయాగ్నస్టిక్ చెక్‌లో విఫలమవుతోంది.",
+      "resolution": [
+        "Google Chrome తెరిచి, బ్రౌజర్ పై-ఎడమ/పై-కుడి మూలలో ఉన్న Settings (⋮ లేదా గేర్ ఐకాన్) పై క్లిక్ చేయండి.",
+        "Privacy and Security > Site Settings కి వెళ్ళి, అప్లికేషన్/సైట్ కోసం మైక్రోఫోన్ అనుమతులను రీసెట్ చేయండి.",
+        "బ్రౌజర్‌ను రీలోడ్ చేసి, అప్లికేషన్‌ను మళ్ళీ తెరవండి; అడిగినప్పుడు మైక్రోఫోన్ యాక్సెస్ కోసం Allow పై క్లిక్ చేయండి."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-Reset",
+          "url": "https://drive.google.com/file/d/1mguLP2x6jvS9CPsosFS7b7U-xbmnodSp/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-001-microphone-permission.png",
+          "caption": "స్క్రీన్‌షాట్: “We need permission to hear you! Please allow microphone access.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_002",
+      "category": "loading",
+      "question": "అప్లికేషన్ పని వేళల్లో ఫాల్‌బ్యాక్ స్క్రీన్ కనిపిస్తోంది",
+      "simple_title": "పాఠశాల సమయంలోనే “Available during school hours” స్క్రీన్ కనిపిస్తోంది",
+      "issue": "నిర్ణయించిన పని వేళల్లోనే ఉన్నప్పటికీ అప్లికేషన్ ఫాల్‌బ్యాక్ స్క్రీన్‌ను చూపిస్తోంది.",
+      "resolution": [
+        "పరికరంలో సిస్టమ్ తేదీ మరియు సమయం సెట్టింగ్‌లను తనిఖీ చేయండి.",
+        "టైమ్ జోన్ UTC కాకుండా IST (Indian Standard Time) గా సెట్ చేయబడిందని నిర్ధారించుకోండి.",
+        "సిస్టమ్ సమయాన్ని తగిన విధంగా సరిచేసి/సింక్ చేసి, అప్లికేషన్‌ను మళ్ళీ ప్రారంభించండి."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Timestamp",
+          "url": "https://drive.google.com/file/d/1cZw1LqFQNzi0MKN4rresTjM6grzySoV5/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-002-fallback-screen.png",
+          "caption": "స్క్రీన్‌షాట్: ఫాల్‌బ్యాక్ స్క్రీన్ — “Available during school hours”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_003",
+      "category": "microphone",
+      "question": "మైక్రోఫోన్ పనిచేయడం లేదు (సిస్టమ్ స్థాయి)",
+      "simple_title": "కంప్యూటర్‌లో మైక్రోఫోన్ పనిచేయడం లేదు",
+      "issue": "ఆపరేటింగ్ సిస్టమ్ స్థాయిలో (అప్లికేషన్ బయట) మైక్రోఫోన్ పనిచేయడం లేదు.",
+      "resolution": [
+        "System/Sound Settings తెరిచి మైక్రోఫోన్ కాన్ఫిగరేషన్‌ను తనిఖీ చేయండి.",
+        "ప్రస్తుత మైక్రోఫోన్ పనిచేయకపోతే, వేరే ఇన్‌పుట్ డివైస్/సెట్టింగ్‌కు మార్చి మళ్ళీ తనిఖీ చేయండి.",
+        "అప్లికేషన్‌ను మళ్ళీ తెరిచే ముందు, మైక్రోఫోన్ సరిగ్గా పనిచేస్తోందని నిర్ధారించుకోవడానికి మైక్రోఫోన్ టెస్ట్ (ఉదా: Google's mic test tool ద్వారా) చేయండి."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-system",
+          "url": "https://drive.google.com/file/d/1siOELIVnZEV7sVYNWiPIbuA5f8aKNFi0/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-003-microphone-not-detected.png",
+          "caption": "స్క్రీన్‌షాట్: “We can't hear you! Make sure your microphone is on.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_004",
+      "category": "onboarding",
+      "question": "విద్యార్థిని ఆన్‌బోర్డ్ చేయడం — HM (హెడ్ మాస్టర్) పోర్టల్",
+      "simple_title": "కొత్త విద్యార్థిని ఎలా చేర్చాలి (HM పోర్టల్)",
+      "issue": "HM పోర్టల్ ద్వారా కొత్త విద్యార్థిని ఎలా ఆన్‌బోర్డ్ చేయాలి/చేర్చాలి.",
+      "resolution": [
+        "లాగిన్ పేజీలో Admin Portal పై క్లిక్ చేయండి.",
+        "లాగిన్ అవ్వడానికి UDISE ID మరియు Password నమోదు చేయండి.",
+        "Manual (Add Manually) పై క్లిక్ చేయండి.",
+        {
+          "text": "అవసరమైన విద్యార్థి వివరాలను నమోదు చేయండి:",
+          "substeps": [
+            "Student Name (విద్యార్థి పేరు)",
+            "Student ID (విద్యార్థి ID)",
+            "Grade (తరగతి)",
+            "Section (సెక్షన్)"
+          ]
+        },
+        "Add పై క్లిక్ చేసి, తర్వాత Submit పై క్లిక్ చేయండి — విద్యార్థి సిస్టమ్‌లో విజయవంతంగా చేర్చబడతారు."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Demo.mp4",
+          "url": "https://drive.google.com/file/d/1G2d6cosaagaQwHWUgwLBM5ZQaIiRSkj8/view?usp=drive_link"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_005",
+      "category": "display",
+      "question": "స్క్రీన్ రిజల్యూషన్",
+      "simple_title": "స్క్రీన్ లేదా బటన్లు కత్తిరించబడి ఉన్నాయి",
+      "issue": "కొన్ని స్క్రీన్ రిజల్యూషన్‌లలో, కొన్ని స్క్రీన్‌లు మరియు బటన్‌లు కత్తిరించబడుతున్నాయి లేదా పూర్తిగా కనిపించడం లేదు.",
+      "resolution": [
+        "బ్రౌజర్‌ను జూమ్ అవుట్ చేసి పేజీ పరిమాణాన్ని తగ్గించడానికి Ctrl + - ఉపయోగించండి.",
+        "లేదా, బ్రౌజర్ జూమ్‌ను డిఫాల్ట్ స్థాయికి రీసెట్ చేయడానికి Ctrl + 0 ఉపయోగించండి.",
+        "అన్ని కంటెంట్ మరియు బటన్‌లు పూర్తిగా కనిపించేలా స్క్రీన్ రిజల్యూషన్‌కు అనుగుణంగా బ్రౌజర్ జూమ్‌ను సర్దుబాటు చేయండి."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Screen-resolution",
+          "url": "https://drive.google.com/file/d/1hhsy0RoasXhOkl2J7xgj3jEq8nV9fNFy/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-005-screen-resolution.png",
+          "caption": "స్క్రీన్‌షాట్: కొన్ని స్క్రీన్ రిజల్యూషన్‌లలో స్క్రీన్ కంటెంట్ కత్తిరించబడటం"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_006",
+      "category": "loading",
+      "question": "“Something went wrong” ఎర్రర్",
+      "simple_title": "“Something went wrong” స్క్రీన్",
+      "issue": "అప్లికేషన్‌ను ఉపయోగిస్తున్నప్పుడు “Something went wrong” స్క్రీన్ కనిపిస్తోంది, అప్లికేషన్ సరిగ్గా లోడ్ అవ్వడం లేదు.",
+      "error_message": "Something went wrong.",
+      "resolution": [
+        "అప్లికేషన్‌ను Chrome లో తెరవండి.",
+        "అడ్రస్ బార్‌కు ఎడమ వైపున, వెబ్‌సైట్ అడ్రస్ పక్కన ఉన్న site settings ఐకాన్‌పై క్లిక్ చేయండి.",
+        "Cookies and site data పై క్లిక్ చేయండి.",
+        "Manage on-device site data పై లేదా సైట్ డేటాను తొలగించే ఆప్షన్‌పై క్లిక్ చేయండి.",
+        "అప్లికేషన్‌కు సంబంధించిన cookies/site data ను తొలగించండి.",
+        "ప్రస్తుత అప్లికేషన్ ట్యాబ్‌ను మూసివేయండి.",
+        "అప్లికేషన్‌ను కొత్త Chrome ట్యాబ్‌లో మళ్ళీ తెరవండి.",
+        "మళ్ళీ లాగిన్ అయి, అప్లికేషన్ సరిగ్గా లోడ్ అవుతుందో లేదో తనిఖీ చేయండి."
+      ],
+      "additional_steps": {
+        "title": "సమస్య ఇంకా కొనసాగితే — హార్డ్ రిఫ్రెష్ చేయండి:",
+        "steps": [
+          "కీబోర్డ్‌పై Ctrl + Shift + R నొక్కండి.",
+          "ఇది అప్లికేషన్‌ను రీలోడ్ చేసి, తాజా ఫైల్‌లను పొందుతుంది."
+        ]
+      },
+      "references": [
+        {
+          "type": "video",
+          "label": "Something went wrong",
+          "url": "https://drive.google.com/file/d/1t2r1la276hT0q4O3WeSYYn4jLB2xoc3l/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-006-something-went-wrong.png",
+          "caption": "స్క్రీన్‌షాట్: “Something went wrong.” ఎర్రర్ స్క్రీన్"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_007",
+      "category": "connectivity",
+      "question": "“Couldn't connect right now” ఎర్రర్",
+      "simple_title": "“Couldn't connect right now” సందేశం",
+      "issue": "అప్లికేషన్‌ను ఉపయోగిస్తున్నప్పుడు “Couldn't connect right now” సందేశం కనిపిస్తోంది; అంటే అప్లికేషన్ ఇంటర్నెట్/సర్వర్‌కు కనెక్ట్ కాలేకపోతోంది.",
+      "error_message": "Couldn't connect right now",
+      "resolution": [
+        "పరికరం స్థిరమైన ఇంటర్నెట్ కనెక్షన్‌కు కనెక్ట్ అయి ఉందో లేదో తనిఖీ చేయండి.",
+        "ఇంటర్నెట్ కనెక్షన్‌ను ధృవీకరించడానికి Google వంటి మరో వెబ్‌సైట్‌ను తెరవండి.",
+        "ఇంటర్నెట్ కనెక్షన్ పనిచేస్తుంటే, అప్లికేషన్ స్క్రీన్‌పై “Try Again” పై క్లిక్ చేయండి.",
+        "సమస్య కొనసాగితే, Ctrl + R ఉపయోగించి పేజీని రిఫ్రెష్ చేయండి.",
+        "అప్పటికీ లోడ్ కాకపోతే, వేరే నెట్‌వర్క్‌కు (ఉదాహరణకు, మొబైల్ హాట్‌స్పాట్) మారి మళ్ళీ ప్రయత్నించండి.",
+        "అప్లికేషన్ వేరే నెట్‌వర్క్‌లో పనిచేస్తే, సమస్యను నెట్‌వర్క్/కనెక్టివిటీ సమస్యగా రిపోర్ట్ చేయండి."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-007-couldnt-connect.jpg",
+          "caption": "స్క్రీన్‌షాట్: “Couldn't connect right now” ఎర్రర్ స్క్రీన్"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_008",
+      "category": "loading",
+      "question": "ఖాళీ/తెల్లని స్క్రీన్",
+      "simple_title": "ఖాళీ తెల్లని స్క్రీన్",
+      "issue": "వెబ్‌సైట్ తెరిచిన తర్వాత అప్లికేషన్ ఖాళీ/తెల్లని స్క్రీన్‌ను చూపిస్తోంది, పేజీ కంటెంట్ లోడ్ అవ్వడం లేదు.",
+      "resolution_title": "Chrome బ్రౌజర్ కాష్‌ను క్లియర్ చేయండి",
+      "resolution": [
+        "కంప్యూటర్‌లో Google Chrome తెరవండి.",
+        "పై-కుడి మూలలో ఉన్న మూడు చుక్కల మెనూ (⋮) పై క్లిక్ చేయండి.",
+        "Settings ఎంచుకోండి.",
+        "Privacy and security → Delete browsing data కి వెళ్ళండి.",
+        "Cached images and files ఎంచుకోండి.",
+        "Delete data పై క్లిక్ చేయండి.",
+        "Chrome ను మూసివేసి మళ్ళీ తెరవండి.",
+        "అప్లికేషన్‌ను మళ్ళీ తెరవండి."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-008-blank-screen.jpg",
+          "caption": "స్క్రీన్‌షాట్: వెబ్‌సైట్ తెరిచిన తర్వాత ఖాళీ/తెల్లని స్క్రీన్"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_009",
+      "category": "display",
+      "question": "స్క్రీన్ రిజల్యూషన్",
+      "simple_title": "మానిటర్‌పై స్క్రీన్ లేదా బటన్లు కత్తిరించబడి ఉన్నాయి",
+      "issue": "కొన్ని స్క్రీన్ రిజల్యూషన్‌లలో, కొన్ని స్క్రీన్‌లు మరియు బటన్‌లు కత్తిరించబడుతున్నాయి లేదా పూర్తిగా కనిపించడం లేదు.",
+      "resolution": [
+        "బ్రౌజర్‌ను జూమ్ అవుట్ చేసి పేజీ పరిమాణాన్ని తగ్గించడానికి Ctrl + - ఉపయోగించండి.",
+        "లేదా, బ్రౌజర్ జూమ్‌ను డిఫాల్ట్ స్థాయికి రీసెట్ చేయడానికి Ctrl + 0 ఉపయోగించండి.",
+        "అన్ని కంటెంట్ మరియు బటన్‌లు పూర్తిగా కనిపించేలా స్క్రీన్ రిజల్యూషన్‌కు అనుగుణంగా బ్రౌజర్ జూమ్‌ను సర్దుబాటు చేయండి."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-009-screen-resolution.jpg",
+          "caption": "ఫోటో: మానిటర్‌పై స్క్రీన్ కంటెంట్ మరియు బటన్‌లు కత్తిరించబడటం"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_010",
+      "category": "onboarding",
+      "question": "విద్యార్థి ఆన్‌బోర్డింగ్ దశలు — హెడ్‌మాస్టర్",
+      "simple_title": "విద్యార్థులను ఎలా చేర్చాలి — ప్రధానోపాధ్యాయుల కోసం గైడ్",
+      "issue": "ఆన్‌బోర్డింగ్ పోర్టల్‌లో విద్యార్థులను ఎలా చేర్చాలో ఉపాధ్యాయులకు తెలియదు.",
+      "resolution": [],
+      "references": [
+        {
+          "type": "document",
+          "label": "How to Add Students – Telangana (for Headmasters)",
+          "url": "https://docs.google.com/document/d/1M0rsNVCK1VrfFL0NrDSko2uH2aG6-5aB4Z9ay6SFEUs/edit?tab=t.0#heading=h.bzqx4m5wk0vl"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_011",
+      "category": "connectivity",
+      "question": "Something went wrong (లాగిన్‌లో సెక్యూరిటీ వెరిఫికేషన్ ఎర్రర్)",
+      "simple_title": "లాగిన్ చేసేటప్పుడు సెక్యూరిటీ వెరిఫికేషన్ ఎర్రర్",
+      "issue": "యాక్టివ్ ఇంటర్నెట్ కనెక్షన్ లేకుండా లాగిన్ అవ్వడానికి ప్రయత్నించినప్పుడు, అప్లికేషన్ ఈ క్రింది ఎర్రర్‌ను చూపిస్తుంది:",
+      "error_message": "Oops! Something went wrong with the security verification...!",
+      "resolution": [
+        "పరికరానికి యాక్టివ్ ఇంటర్నెట్ కనెక్షన్ ఉందో లేదో తనిఖీ చేయండి.",
+        "పరికరం ఇంటర్నెట్‌కు కనెక్ట్ కాకపోతే, స్థిరమైన Wi-Fi లేదా మొబైల్ నెట్‌వర్క్‌కు కనెక్ట్ చేయండి.",
+        "అప్లికేషన్ పేజీని రిఫ్రెష్ చేయండి.",
+        "మళ్ళీ లాగిన్ అవ్వడానికి ప్రయత్నించండి."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-011-security-verification.png",
+          "caption": "స్క్రీన్‌షాట్: లాగిన్ పేజీలో “Oops! Something went wrong with the security verification...!” సందేశం"
+        }
+      ]
+    }
+  ]
+}

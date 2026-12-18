@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "language": "en",
+    "language_name": "English",
+    "translation_status": "source",
+    "source_document": "AXL Program — Field Visit FAQ"
+  },
+  "ui": {
+    "skip_to_content": "Skip to main content",
+    "site_title": "Help Center",
+    "site_subtitle": "Frequently Asked Questions",
+    "nav_home": "Home",
+    "nav_all_questions": "All problems",
+    "language_label": "Language",
+    "hero_title": "How can we help you?",
+    "hero_subtitle": "Type your problem below, or tap the picture that looks like your screen.",
+    "search_label": "Search FAQs",
+    "search_placeholder": "Type your problem here",
+    "clear_search": "Clear search",
+    "browse_categories": "Problems by topic",
+    "frequently_accessed": "Most common problems",
+    "view_all_questions": "See all problems",
+    "question_count_one": "{n} problem",
+    "question_count_other": "{n} problems",
+    "search_results_for": "Search results for “{q}”",
+    "result_count_one": "{n} result",
+    "result_count_other": "{n} results",
+    "no_results_title": "No problem found for this search",
+    "no_results_hint": "Try a shorter word, like “microphone” or “screen”, or choose a topic below.",
+    "label_error_message": "Message on the screen",
+    "open_in_new_tab": "opens in a new tab",
+    "enlarge_image": "Tap to see bigger",
+    "close": "Close",
+    "copy_link": "Copy link to share",
+    "link_copied": "Link copied",
+    "not_translated": "Not yet translated — shown in English",
+    "translation_draft_notice": "Translations in this language are drafts pending review.",
+    "page_not_found": "Page not found",
+    "back_to_home": "Back to Help Center",
+    "load_error": "Could not load the FAQ content. Please refresh the page.",
+    "footer_text": "AXL Program — Help Center",
+    "choose_language": "Choose language",
+    "find_by_picture": "What do you see on your screen?",
+    "find_by_picture_hint": "Tap the picture that looks like your screen.",
+    "back": "Back",
+    "label_problem": "The problem",
+    "label_screen": "Does your screen look like this?",
+    "label_fix": "How to fix it",
+    "steps_hint": "Tap each step when you have done it.",
+    "step_done": "Done",
+    "all_steps_done": "All steps done! Check if the problem is solved.",
+    "watch_video": "Watch the video",
+    "open_guide": "Open the guide",
+    "related": "Other problems in this topic",
+    "listen": "Listen",
+    "stop_listening": "Stop",
+    "label_reference": "Reference number",
+    "step_word": "Step",
+    "listen_unavailable": "This device does not have a {lang} voice yet, so it cannot read this page aloud.",
+    "listen_help_android": "On an Android phone: open Settings, search for “Text-to-speech”, choose “Speech Services by Google”, tap “Install voice data” and download {lang}. Then reload this page.",
+    "listen_help_computer": "On a computer: open this page in Microsoft Edge, which has {lang} voices built in (needs internet).",
+    "video_hint": "Shows how to fix it, step by step"
+  },
+  "categories": {
+    "microphone": {
+      "name": "Microphone problems",
+      "description": "The microphone check fails, or the microphone does not work"
+    },
+    "loading": {
+      "name": "Error or blank screen",
+      "description": "“Something went wrong”, a blank white screen, or the school-hours screen"
+    },
+    "onboarding": {
+      "name": "Adding students",
+      "description": "How the Headmaster adds students in the HM Portal"
+    },
+    "display": {
+      "name": "Screen is cut off",
+      "description": "Parts of the screen or buttons are not fully visible"
+    },
+    "connectivity": {
+      "name": "Internet and login problems",
+      "description": "“Couldn't connect right now” and login errors without internet"
+    }
+  },
+  "faqs": [
+    {
+      "faq_id": "FAQ_001",
+      "category": "microphone",
+      "question": "Microphone Diagnostic Not Working (Application Level)",
+      "simple_title": "Microphone check fails in the app",
+      "issue": "The microphone fails the diagnostic check within the application.",
+      "resolution": [
+        "Open Google Chrome and click the Settings (⋮ or gear icon) in the top-left/top-right corner of the browser.",
+        "Go to Privacy and Security > Site Settings, and reset microphone permissions for the application/site.",
+        "Reload the browser, open the application again, and when prompted, click Allow for microphone access."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-Reset",
+          "url": "https://drive.google.com/file/d/1mguLP2x6jvS9CPsosFS7b7U-xbmnodSp/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-001-microphone-permission.png",
+          "caption": "Screenshot: “We need permission to hear you! Please allow microphone access.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_002",
+      "category": "loading",
+      "question": "Fallback Screen Appears During Application Working Hours",
+      "simple_title": "“Available during school hours” screen appears during school time",
+      "issue": "The application shows a fallback screen even though it is within the defined working hours.",
+      "resolution": [
+        "Check the system date and time settings on the device.",
+        "Ensure the time zone is set to IST (Indian Standard Time) and not UTC.",
+        "Correct/sync the system time accordingly and relaunch the application."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Timestamp",
+          "url": "https://drive.google.com/file/d/1cZw1LqFQNzi0MKN4rresTjM6grzySoV5/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-002-fallback-screen.png",
+          "caption": "Screenshot: fallback screen — “Available during school hours”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_003",
+      "category": "microphone",
+      "question": "Microphone Not Working (System Level)",
+      "simple_title": "Microphone does not work on the computer",
+      "issue": "The microphone does not work at the operating system level (outside the application).",
+      "resolution": [
+        "Open System/Sound Settings and check the microphone configuration.",
+        "If the current microphone is not working, switch to a different input device/setting and check again.",
+        "Run a microphone test (e.g., via Google's mic test tool) to confirm the microphone is functioning correctly before reopening the application."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-system",
+          "url": "https://drive.google.com/file/d/1siOELIVnZEV7sVYNWiPIbuA5f8aKNFi0/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-003-microphone-not-detected.png",
+          "caption": "Screenshot: “We can't hear you! Make sure your microphone is on.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_004",
+      "category": "onboarding",
+      "question": "Onboarding a Student — HM (Head Master) Portal",
+      "simple_title": "How to add a new student (HM Portal)",
+      "issue": "How to onboard/add a new student through the HM Portal.",
+      "resolution": [
+        "On the login page, click Admin Portal.",
+        "Enter the UDISE ID and Password to log in.",
+        "Click on Manual (Add Manually).",
+        {
+          "text": "Enter the required student details:",
+          "substeps": [
+            "Student Name",
+            "Student ID",
+            "Grade",
+            "Section"
+          ]
+        },
+        "Click Add, then click Submit — the student will be successfully added to the system."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Demo.mp4",
+          "url": "https://drive.google.com/file/d/1G2d6cosaagaQwHWUgwLBM5ZQaIiRSkj8/view?usp=drive_link"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_005",
+      "category": "display",
+      "question": "Screen Resolution",
+      "simple_title": "Screen or buttons are cut off",
+      "issue": "In some screen resolutions, certain screens and buttons are getting cut off or are not fully visible.",
+      "resolution": [
+        "Use Ctrl + - to zoom out the browser and reduce the page size.",
+        "Alternatively, use Ctrl + 0 to reset the browser zoom to the default level.",
+        "Adjust the browser zoom based on the screen resolution so that all content and buttons are fully visible."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Screen-resolution",
+          "url": "https://drive.google.com/file/d/1hhsy0RoasXhOkl2J7xgj3jEq8nV9fNFy/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-005-screen-resolution.png",
+          "caption": "Screenshot: screen content cut off at some screen resolutions"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_006",
+      "category": "loading",
+      "question": "“Something went wrong” Error",
+      "simple_title": "“Something went wrong” screen",
+      "issue": "While accessing the application, the “Something went wrong” screen is displayed and the application does not load properly.",
+      "error_message": "Something went wrong.",
+      "resolution": [
+        "Open the application in Chrome.",
+        "Click the site settings icon on the left side of the address bar, next to the website address.",
+        "Click on Cookies and site data.",
+        "Click Manage on-device site data or the option to delete the site data.",
+        "Delete the cookies/site data related to the application.",
+        "Close the current application tab.",
+        "Open the application again in a new Chrome tab.",
+        "Log in again and check whether the application loads correctly."
+      ],
+      "additional_steps": {
+        "title": "If the issue still occurs — perform a hard refresh:",
+        "steps": [
+          "Press Ctrl + Shift + R on the keyboard.",
+          "This will reload the application and fetch the latest files."
+        ]
+      },
+      "references": [
+        {
+          "type": "video",
+          "label": "Something went wrong",
+          "url": "https://drive.google.com/file/d/1t2r1la276hT0q4O3WeSYYn4jLB2xoc3l/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-006-something-went-wrong.png",
+          "caption": "Screenshot: “Something went wrong.” error screen"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_007",
+      "category": "connectivity",
+      "question": "“Couldn't connect right now” Error",
+      "simple_title": "“Couldn't connect right now” message",
+      "issue": "While accessing the application, the “Couldn't connect right now” message is displayed, indicating that the application is unable to connect to the internet/server.",
+      "error_message": "Couldn't connect right now",
+      "resolution": [
+        "Check whether the device is connected to a stable internet connection.",
+        "Open another website, such as Google, to verify the internet connection.",
+        "If the internet connection is working, click “Try Again” on the application screen.",
+        "If the issue persists, refresh the page using Ctrl + R.",
+        "If it still does not load, switch to a different network (for example, mobile hotspot) and try again.",
+        "If the application works on another network, report the issue as a network/connectivity issue."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-007-couldnt-connect.jpg",
+          "caption": "Screenshot: “Couldn't connect right now” error screen"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_008",
+      "category": "loading",
+      "question": "Blank/White Screen",
+      "simple_title": "Blank white screen",
+      "issue": "The application displays a blank/white screen after opening the website, and the page content does not load.",
+      "resolution_title": "Clear the Chrome browser cache",
+      "resolution": [
+        "Open Google Chrome on the computer.",
+        "Click the three-dot menu (⋮) in the top-right corner.",
+        "Select Settings.",
+        "Go to Privacy and security → Delete browsing data.",
+        "Select Cached images and files.",
+        "Click Delete data.",
+        "Close and reopen Chrome.",
+        "Open the application again."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-008-blank-screen.jpg",
+          "caption": "Screenshot: blank/white screen after opening the website"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_009",
+      "category": "display",
+      "question": "Screen Resolution",
+      "simple_title": "Screen or buttons are cut off on the monitor",
+      "issue": "In some screen resolutions, certain screens and buttons are getting cut off or are not fully visible.",
+      "resolution": [
+        "Use Ctrl + - to zoom out the browser and reduce the page size.",
+        "Alternatively, use Ctrl + 0 to reset the browser zoom to the default level.",
+        "Adjust the browser zoom based on the screen resolution so that all content and buttons are fully visible."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-009-screen-resolution.jpg",
+          "caption": "Photo: screen content and buttons cut off on a monitor"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_010",
+      "category": "onboarding",
+      "question": "Student Onboarding Steps — Headmaster",
+      "simple_title": "How to add students — guide for Headmasters",
+      "issue": "Teachers are not aware of how to add students in the onboarding portal.",
+      "resolution": [],
+      "references": [
+        {
+          "type": "document",
+          "label": "How to Add Students – Telangana (for Headmasters)",
+          "url": "https://docs.google.com/document/d/1M0rsNVCK1VrfFL0NrDSko2uH2aG6-5aB4Z9ay6SFEUs/edit?tab=t.0#heading=h.bzqx4m5wk0vl"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_011",
+      "category": "connectivity",
+      "question": "Something went wrong (security verification error at login)",
+      "simple_title": "Security verification error when logging in",
+      "issue": "When attempting to log in without an active internet connection, the application displays the following error:",
+      "error_message": "Oops! Something went wrong with the security verification...!",
+      "resolution": [
+        "Check whether the device has an active internet connection.",
+        "If the device is not connected to the internet, connect it to a stable Wi-Fi or mobile network.",
+        "Refresh the application page.",
+        "Try logging in again."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-011-security-verification.png",
+          "caption": "Screenshot: “Oops! Something went wrong with the security verification...!” message on the login page"
+        }
+      ]
+    }
+  ]
+}

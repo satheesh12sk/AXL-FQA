@@ -1,0 +1,28 @@
+# Copies the content sheet into data/*.json once a day (and on demand), so the
+# backup shipped with the site stays up to date. The site itself reads the sheet
+# live; this is only the fallback for when the sheet can't be reached.
+name: Sync content sheet
+on:
+  schedule:
+    - cron: '30 0 * * *'   # every day, 06:00 IST
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copy the sheet into data/ and run the data checks
+        run: node tools/sheet-sync.mjs
+      - name: Save the changes
+        run: |
+          if git diff --quiet -- data; then echo "No changes."; exit 0; fi
+          git config user.name "content-sheet-sync"
+          git config user.email "content-sheet-sync@users.noreply.github.com"
+          git add data
+          git commit -m "Sync content from the content sheet"
+          git push

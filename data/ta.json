@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "language": "ta",
+    "language_name": "தமிழ்",
+    "translation_status": "draft",
+    "translation_note": "Draft translation prepared from the English source. Needs review by a native speaker before release. Technical terms, button names and on-screen error messages are intentionally kept in English."
+  },
+  "ui": {
+    "skip_to_content": "முதன்மை உள்ளடக்கத்திற்குச் செல்லவும்",
+    "site_title": "உதவி மையம்",
+    "site_subtitle": "அடிக்கடி கேட்கப்படும் கேள்விகள்",
+    "nav_home": "முகப்பு",
+    "nav_all_questions": "அனைத்து பிரச்சனைகள்",
+    "language_label": "மொழி",
+    "hero_title": "நாங்கள் உங்களுக்கு எப்படி உதவலாம்?",
+    "hero_subtitle": "உங்கள் பிரச்சனையை கீழே தட்டச்சு செய்யுங்கள், அல்லது உங்கள் திரையைப் போலத் தோன்றும் படத்தைத் தொடுங்கள்.",
+    "search_label": "FAQ-களைத் தேடுங்கள்",
+    "search_placeholder": "உங்கள் பிரச்சனையை இங்கே எழுதுங்கள்",
+    "clear_search": "தேடலை அழி",
+    "browse_categories": "தலைப்பு வாரியாக பிரச்சனைகள்",
+    "frequently_accessed": "அடிக்கடி வரும் பிரச்சனைகள்",
+    "view_all_questions": "அனைத்து பிரச்சனைகளையும் பார்க்கவும்",
+    "question_count_one": "{n} பிரச்சனை",
+    "question_count_other": "{n} பிரச்சனைகள்",
+    "search_results_for": "“{q}” க்கான தேடல் முடிவுகள்",
+    "result_count_one": "{n} முடிவு",
+    "result_count_other": "{n} முடிவுகள்",
+    "no_results_title": "இந்தத் தேடலுக்கு எந்தப் பிரச்சனையும் கிடைக்கவில்லை",
+    "no_results_hint": "“microphone” அல்லது “screen” போன்ற சிறிய சொல்லை முயற்சிக்கவும், அல்லது கீழே ஒரு தலைப்பைத் தேர்ந்தெடுக்கவும்.",
+    "label_error_message": "திரையில் தெரியும் செய்தி",
+    "open_in_new_tab": "புதிய தாவலில் திறக்கும்",
+    "enlarge_image": "பெரிதாகப் பார்க்கத் தொடுங்கள்",
+    "close": "மூடு",
+    "copy_link": "பகிர இணைப்பை நகலெடுக்கவும்",
+    "link_copied": "இணைப்பு நகலெடுக்கப்பட்டது",
+    "not_translated": "இன்னும் மொழிபெயர்க்கப்படவில்லை — ஆங்கிலத்தில் காட்டப்படுகிறது",
+    "translation_draft_notice": "இந்த மொழியின் மொழிபெயர்ப்புகள் வரைவு நிலையில் உள்ளன; மதிப்பாய்வு நிலுவையில் உள்ளது.",
+    "page_not_found": "பக்கம் கிடைக்கவில்லை",
+    "back_to_home": "உதவி மையத்திற்குத் திரும்பு",
+    "load_error": "FAQ உள்ளடக்கத்தை ஏற்ற முடியவில்லை. பக்கத்தைப் புதுப்பிக்கவும்.",
+    "footer_text": "AXL திட்டம் — உதவி மையம்",
+    "choose_language": "மொழியைத் தேர்ந்தெடுக்கவும்",
+    "find_by_picture": "உங்கள் திரையில் என்ன தெரிகிறது?",
+    "find_by_picture_hint": "உங்கள் திரையைப் போலத் தோன்றும் படத்தைத் தொடுங்கள்.",
+    "back": "பின்செல்",
+    "label_problem": "பிரச்சனை",
+    "label_screen": "உங்கள் திரை இப்படித் தெரிகிறதா?",
+    "label_fix": "எப்படி சரிசெய்வது",
+    "steps_hint": "ஒவ்வொரு படியையும் முடித்த பிறகு அதைத் தொடுங்கள்.",
+    "step_done": "முடிந்தது",
+    "all_steps_done": "அனைத்து படிகளும் முடிந்தன! பிரச்சனை தீர்ந்ததா என்று பாருங்கள்.",
+    "watch_video": "வீடியோவைப் பாருங்கள்",
+    "open_guide": "வழிகாட்டியைத் திறக்கவும்",
+    "related": "இந்தத் தலைப்பில் உள்ள மற்ற பிரச்சனைகள்",
+    "listen": "கேளுங்கள்",
+    "stop_listening": "நிறுத்து",
+    "label_reference": "குறிப்பு எண்",
+    "step_word": "படி",
+    "listen_unavailable": "இந்தச் சாதனத்தில் இன்னும் {lang} குரல் இல்லை, எனவே இந்தப் பக்கத்தை வாசித்துக் காட்ட முடியாது.",
+    "listen_help_android": "Android போனில்: Settings-ஐத் திறந்து, “Text-to-speech” எனத் தேடி, “Speech Services by Google”-ஐத் தேர்ந்தெடுத்து, “Install voice data”-வைத் தொட்டு {lang}-ஐப் பதிவிறக்குங்கள். பிறகு இந்தப் பக்கத்தை மீண்டும் ஏற்றுங்கள்.",
+    "listen_help_computer": "கணினியில்: இந்தப் பக்கத்தை Microsoft Edge-இல் திறக்கவும்; அதில் {lang} குரல்கள் உள்ளன (இணையம் தேவை).",
+    "video_hint": "படிப்படியாக எப்படி சரிசெய்வது என்று காட்டுகிறது"
+  },
+  "categories": {
+    "microphone": {
+      "name": "மைக்ரோஃபோன் பிரச்சனைகள்",
+      "description": "மைக்ரோஃபோன் சோதனை தோல்வியடைகிறது, அல்லது மைக்ரோஃபோன் வேலை செய்யவில்லை"
+    },
+    "loading": {
+      "name": "பிழை அல்லது வெற்றுத் திரை",
+      "description": "“Something went wrong”, வெள்ளை வெற்றுத் திரை, அல்லது பள்ளி நேரத் திரை"
+    },
+    "onboarding": {
+      "name": "மாணவர்களைச் சேர்த்தல்",
+      "description": "HM போர்ட்டலில் தலைமை ஆசிரியர் மாணவர்களை எப்படிச் சேர்ப்பது"
+    },
+    "display": {
+      "name": "திரை வெட்டப்பட்டுள்ளது",
+      "description": "திரையின் பகுதிகள் அல்லது பொத்தான்கள் முழுமையாகத் தெரியவில்லை"
+    },
+    "connectivity": {
+      "name": "இணையம் மற்றும் உள்நுழைவு பிரச்சனைகள்",
+      "description": "“Couldn't connect right now” மற்றும் இணையம் இல்லாமல் உள்நுழையும்போது வரும் பிழைகள்"
+    }
+  },
+  "faqs": [
+    {
+      "faq_id": "FAQ_001",
+      "category": "microphone",
+      "question": "மைக்ரோஃபோன் சோதனை (Diagnostic) வேலை செய்யவில்லை (பயன்பாட்டு நிலை)",
+      "simple_title": "செயலியில் மைக்ரோஃபோன் சோதனை தோல்வியடைகிறது",
+      "issue": "பயன்பாட்டில் மைக்ரோஃபோன் சோதனையில் (diagnostic check) தோல்வியடைகிறது.",
+      "resolution": [
+        "Google Chrome-ஐத் திறந்து, உலாவியின் மேல்-இடது/மேல்-வலது மூலையில் உள்ள Settings (⋮ அல்லது கியர் ஐகான்) மீது கிளிக் செய்யவும்.",
+        "Privacy and Security > Site Settings-க்குச் சென்று, பயன்பாடு/தளத்திற்கான மைக்ரோஃபோன் அனுமதிகளை மீட்டமைக்கவும் (reset).",
+        "உலாவியை மீண்டும் ஏற்றி (reload), பயன்பாட்டை மீண்டும் திறக்கவும்; கேட்கப்படும்போது மைக்ரோஃபோன் அணுகலுக்கு Allow என்பதைக் கிளிக் செய்யவும்."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-Reset",
+          "url": "https://drive.google.com/file/d/1mguLP2x6jvS9CPsosFS7b7U-xbmnodSp/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-001-microphone-permission.png",
+          "caption": "ஸ்கிரீன்ஷாட்: “We need permission to hear you! Please allow microphone access.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_002",
+      "category": "loading",
+      "question": "பயன்பாட்டின் வேலை நேரத்தில் ஃபால்பேக் திரை தோன்றுகிறது",
+      "simple_title": "பள்ளி நேரத்திலேயே “Available during school hours” திரை தோன்றுகிறது",
+      "issue": "வரையறுக்கப்பட்ட வேலை நேரத்திற்குள் இருந்தாலும், பயன்பாடு ஃபால்பேக் திரையைக் காட்டுகிறது.",
+      "resolution": [
+        "சாதனத்தில் கணினி தேதி மற்றும் நேர அமைப்புகளைச் சரிபார்க்கவும்.",
+        "நேர மண்டலம் UTC அல்ல, IST (Indian Standard Time) என அமைக்கப்பட்டுள்ளதை உறுதிசெய்யவும்.",
+        "கணினி நேரத்தை அதற்கேற்ப சரிசெய்து/ஒத்திசைத்து (sync), பயன்பாட்டை மீண்டும் தொடங்கவும்."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Timestamp",
+          "url": "https://drive.google.com/file/d/1cZw1LqFQNzi0MKN4rresTjM6grzySoV5/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-002-fallback-screen.png",
+          "caption": "ஸ்கிரீன்ஷாட்: ஃபால்பேக் திரை — “Available during school hours”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_003",
+      "category": "microphone",
+      "question": "மைக்ரோஃபோன் வேலை செய்யவில்லை (கணினி நிலை)",
+      "simple_title": "கணினியில் மைக்ரோஃபோன் வேலை செய்யவில்லை",
+      "issue": "இயக்க முறைமை (operating system) நிலையில் (பயன்பாட்டிற்கு வெளியே) மைக்ரோஃபோன் வேலை செய்யவில்லை.",
+      "resolution": [
+        "System/Sound Settings-ஐத் திறந்து மைக்ரோஃபோன் அமைப்பைச் சரிபார்க்கவும்.",
+        "தற்போதைய மைக்ரோஃபோன் வேலை செய்யவில்லை என்றால், வேறு உள்ளீட்டுச் சாதனம்/அமைப்புக்கு மாற்றி மீண்டும் சரிபார்க்கவும்.",
+        "பயன்பாட்டை மீண்டும் திறப்பதற்கு முன், மைக்ரோஃபோன் சரியாக வேலை செய்கிறதா என்பதை உறுதிப்படுத்த மைக்ரோஃபோன் சோதனையை (எ.கா., Google's mic test tool மூலம்) இயக்கவும்."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Microphone-system",
+          "url": "https://drive.google.com/file/d/1siOELIVnZEV7sVYNWiPIbuA5f8aKNFi0/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-003-microphone-not-detected.png",
+          "caption": "ஸ்கிரீன்ஷாட்: “We can't hear you! Make sure your microphone is on.”"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_004",
+      "category": "onboarding",
+      "question": "மாணவரைச் சேர்த்தல் — HM (தலைமை ஆசிரியர்) போர்ட்டல்",
+      "simple_title": "புதிய மாணவரை எப்படிச் சேர்ப்பது (HM போர்ட்டல்)",
+      "issue": "HM போர்ட்டல் மூலம் புதிய மாணவரை எவ்வாறு சேர்ப்பது (onboard).",
+      "resolution": [
+        "உள்நுழைவுப் பக்கத்தில் Admin Portal என்பதைக் கிளிக் செய்யவும்.",
+        "உள்நுழைய UDISE ID மற்றும் Password-ஐ உள்ளிடவும்.",
+        "Manual (Add Manually) என்பதைக் கிளிக் செய்யவும்.",
+        {
+          "text": "தேவையான மாணவர் விவரங்களை உள்ளிடவும்:",
+          "substeps": [
+            "Student Name (மாணவர் பெயர்)",
+            "Student ID (மாணவர் ID)",
+            "Grade (வகுப்பு)",
+            "Section (பிரிவு)"
+          ]
+        },
+        "Add என்பதைக் கிளிக் செய்து, பின்னர் Submit என்பதைக் கிளிக் செய்யவும் — மாணவர் வெற்றிகரமாக கணினியில் சேர்க்கப்படுவார்."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Demo.mp4",
+          "url": "https://drive.google.com/file/d/1G2d6cosaagaQwHWUgwLBM5ZQaIiRSkj8/view?usp=drive_link"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_005",
+      "category": "display",
+      "question": "திரை தெளிவுத்திறன் (Screen Resolution)",
+      "simple_title": "திரை அல்லது பொத்தான்கள் வெட்டப்பட்டுள்ளன",
+      "issue": "சில திரை தெளிவுத்திறன்களில், சில திரைகள் மற்றும் பொத்தான்கள் துண்டிக்கப்படுகின்றன அல்லது முழுமையாகத் தெரியவில்லை.",
+      "resolution": [
+        "உலாவியை ஜூம் அவுட் செய்து பக்க அளவைக் குறைக்க Ctrl + - பயன்படுத்தவும்.",
+        "மாற்றாக, உலாவியின் ஜூமை இயல்பு நிலைக்கு மீட்டமைக்க Ctrl + 0 பயன்படுத்தவும்.",
+        "அனைத்து உள்ளடக்கமும் பொத்தான்களும் முழுமையாகத் தெரியும் வகையில், திரை தெளிவுத்திறனுக்கு ஏற்ப உலாவியின் ஜூமைச் சரிசெய்யவும்."
+      ],
+      "references": [
+        {
+          "type": "video",
+          "label": "Screen-resolution",
+          "url": "https://drive.google.com/file/d/1hhsy0RoasXhOkl2J7xgj3jEq8nV9fNFy/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-005-screen-resolution.png",
+          "caption": "ஸ்கிரீன்ஷாட்: சில திரை தெளிவுத்திறன்களில் திரை உள்ளடக்கம் துண்டிக்கப்படுதல்"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_006",
+      "category": "loading",
+      "question": "“Something went wrong” பிழை",
+      "simple_title": "“Something went wrong” திரை",
+      "issue": "பயன்பாட்டை அணுகும்போது “Something went wrong” திரை காட்டப்படுகிறது, பயன்பாடு சரியாக ஏற்றப்படவில்லை.",
+      "error_message": "Something went wrong.",
+      "resolution": [
+        "பயன்பாட்டை Chrome-இல் திறக்கவும்.",
+        "முகவரிப் பட்டியின் இடது பக்கத்தில், இணையதள முகவரிக்கு அருகில் உள்ள site settings ஐகானைக் கிளிக் செய்யவும்.",
+        "Cookies and site data என்பதைக் கிளிக் செய்யவும்.",
+        "Manage on-device site data அல்லது தளத் தரவை நீக்கும் விருப்பத்தைக் கிளிக் செய்யவும்.",
+        "பயன்பாடு தொடர்பான cookies/site data-வை நீக்கவும்.",
+        "தற்போதைய பயன்பாட்டுத் தாவலை மூடவும்.",
+        "புதிய Chrome தாவலில் பயன்பாட்டை மீண்டும் திறக்கவும்.",
+        "மீண்டும் உள்நுழைந்து, பயன்பாடு சரியாக ஏற்றப்படுகிறதா என்பதைச் சரிபார்க்கவும்."
+      ],
+      "additional_steps": {
+        "title": "பிரச்சனை இன்னும் தொடர்ந்தால் — ஹார்ட் ரிஃப்ரெஷ் (hard refresh) செய்யவும்:",
+        "steps": [
+          "விசைப்பலகையில் Ctrl + Shift + R அழுத்தவும்.",
+          "இது பயன்பாட்டை மீண்டும் ஏற்றி, சமீபத்திய கோப்புகளைப் பெறும்."
+        ]
+      },
+      "references": [
+        {
+          "type": "video",
+          "label": "Something went wrong",
+          "url": "https://drive.google.com/file/d/1t2r1la276hT0q4O3WeSYYn4jLB2xoc3l/view?usp=drive_link"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/faq-006-something-went-wrong.png",
+          "caption": "ஸ்கிரீன்ஷாட்: “Something went wrong.” பிழைத் திரை"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_007",
+      "category": "connectivity",
+      "question": "“Couldn't connect right now” பிழை",
+      "simple_title": "“Couldn't connect right now” செய்தி",
+      "issue": "பயன்பாட்டை அணுகும்போது “Couldn't connect right now” செய்தி காட்டப்படுகிறது; இது பயன்பாட்டால் இணையம்/சர்வருடன் இணைக்க முடியவில்லை என்பதைக் குறிக்கிறது.",
+      "error_message": "Couldn't connect right now",
+      "resolution": [
+        "சாதனம் நிலையான இணைய இணைப்புடன் இணைக்கப்பட்டுள்ளதா என்பதைச் சரிபார்க்கவும்.",
+        "இணைய இணைப்பைச் சரிபார்க்க Google போன்ற வேறொரு இணையதளத்தைத் திறக்கவும்.",
+        "இணைய இணைப்பு வேலை செய்தால், பயன்பாட்டுத் திரையில் “Try Again” என்பதைக் கிளிக் செய்யவும்.",
+        "பிரச்சனை தொடர்ந்தால், Ctrl + R பயன்படுத்தி பக்கத்தைப் புதுப்பிக்கவும்.",
+        "அப்போதும் ஏற்றப்படவில்லை என்றால், வேறொரு நெட்வொர்க்கிற்கு (எடுத்துக்காட்டாக, மொபைல் ஹாட்ஸ்பாட்) மாறி மீண்டும் முயற்சிக்கவும்.",
+        "வேறொரு நெட்வொர்க்கில் பயன்பாடு வேலை செய்தால், அதை நெட்வொர்க்/இணைப்புப் பிரச்சனையாகப் புகாரளிக்கவும்."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-007-couldnt-connect.jpg",
+          "caption": "ஸ்கிரீன்ஷாட்: “Couldn't connect right now” பிழைத் திரை"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_008",
+      "category": "loading",
+      "question": "வெற்று/வெள்ளைத் திரை",
+      "simple_title": "வெள்ளை வெற்றுத் திரை",
+      "issue": "இணையதளத்தைத் திறந்த பிறகு பயன்பாடு வெற்று/வெள்ளைத் திரையைக் காட்டுகிறது, பக்க உள்ளடக்கம் ஏற்றப்படவில்லை.",
+      "resolution_title": "Chrome உலாவியின் கேஷை (cache) அழிக்கவும்",
+      "resolution": [
+        "கணினியில் Google Chrome-ஐத் திறக்கவும்.",
+        "மேல்-வலது மூலையில் உள்ள மூன்று-புள்ளி மெனுவை (⋮) கிளிக் செய்யவும்.",
+        "Settings என்பதைத் தேர்ந்தெடுக்கவும்.",
+        "Privacy and security → Delete browsing data-க்குச் செல்லவும்.",
+        "Cached images and files என்பதைத் தேர்ந்தெடுக்கவும்.",
+        "Delete data என்பதைக் கிளிக் செய்யவும்.",
+        "Chrome-ஐ மூடிவிட்டு மீண்டும் திறக்கவும்.",
+        "பயன்பாட்டை மீண்டும் திறக்கவும்."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-008-blank-screen.jpg",
+          "caption": "ஸ்கிரீன்ஷாட்: இணையதளத்தைத் திறந்த பிறகு வெற்று/வெள்ளைத் திரை"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_009",
+      "category": "display",
+      "question": "திரை தெளிவுத்திறன் (Screen Resolution)",
+      "simple_title": "மானிட்டரில் திரை அல்லது பொத்தான்கள் வெட்டப்பட்டுள்ளன",
+      "issue": "சில திரை தெளிவுத்திறன்களில், சில திரைகள் மற்றும் பொத்தான்கள் துண்டிக்கப்படுகின்றன அல்லது முழுமையாகத் தெரியவில்லை.",
+      "resolution": [
+        "உலாவியை ஜூம் அவுட் செய்து பக்க அளவைக் குறைக்க Ctrl + - பயன்படுத்தவும்.",
+        "மாற்றாக, உலாவியின் ஜூமை இயல்பு நிலைக்கு மீட்டமைக்க Ctrl + 0 பயன்படுத்தவும்.",
+        "அனைத்து உள்ளடக்கமும் பொத்தான்களும் முழுமையாகத் தெரியும் வகையில், திரை தெளிவுத்திறனுக்கு ஏற்ப உலாவியின் ஜூமைச் சரிசெய்யவும்."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-009-screen-resolution.jpg",
+          "caption": "புகைப்படம்: மானிட்டரில் திரை உள்ளடக்கமும் பொத்தான்களும் துண்டிக்கப்பட்டுள்ளன"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ_010",
+      "category": "onboarding",
+      "question": "மாணவர் சேர்க்கை படிகள் — தலைமை ஆசிரியர்",
+      "simple_title": "மாணவர்களை எப்படிச் சேர்ப்பது — தலைமை ஆசிரியர்களுக்கான வழிகாட்டி",
+      "issue": "சேர்க்கை (onboarding) போர்ட்டலில் மாணவர்களை எவ்வாறு சேர்ப்பது என்று ஆசிரியர்களுக்குத் தெரியவில்லை.",
+      "resolution": [],
+      "references": [
+        {
+          "type": "document",
+          "label": "How to Add Students – Telangana (for Headmasters)",
+          "url": "https://docs.google.com/document/d/1M0rsNVCK1VrfFL0NrDSko2uH2aG6-5aB4Z9ay6SFEUs/edit?tab=t.0#heading=h.bzqx4m5wk0vl"
+        }
+      ],
+      "images": []
+    },
+    {
+      "faq_id": "FAQ_011",
+      "category": "connectivity",
+      "question": "Something went wrong (உள்நுழைவின்போது பாதுகாப்புச் சரிபார்ப்புப் பிழை)",
+      "simple_title": "உள்நுழையும்போது பாதுகாப்புச் சரிபார்ப்பு (security verification) பிழை",
+      "issue": "செயலில் உள்ள இணைய இணைப்பு இல்லாமல் உள்நுழைய முயற்சிக்கும்போது, பயன்பாடு பின்வரும் பிழையைக் காட்டுகிறது:",
+      "error_message": "Oops! Something went wrong with the security verification...!",
+      "resolution": [
+        "சாதனத்தில் செயலில் உள்ள இணைய இணைப்பு உள்ளதா என்பதைச் சரிபார்க்கவும்.",
+        "சாதனம் இணையத்துடன் இணைக்கப்படவில்லை என்றால், அதை நிலையான Wi-Fi அல்லது மொபைல் நெட்வொர்க்குடன் இணைக்கவும்.",
+        "பயன்பாட்டுப் பக்கத்தைப் புதுப்பிக்கவும் (refresh).",
+        "மீண்டும் உள்நுழைய முயற்சிக்கவும்."
+      ],
+      "references": [],
+      "images": [
+        {
+          "src": "assets/images/faq-011-security-verification.png",
+          "caption": "ஸ்கிரீன்ஷாட்: உள்நுழைவுப் பக்கத்தில் “Oops! Something went wrong with the security verification...!” செய்தி"
+        }
+      ]
+    }
+  ]
+}

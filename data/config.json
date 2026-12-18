@@ -1,0 +1,22 @@
+{
+  "default_language": "en",
+  "sheet": {
+    "problems_csv": "",
+    "topics_csv": ""
+  },
+  "languages": [
+    { "code": "en", "label": "English",  "file": "data/en.json" },
+    { "code": "te", "label": "తెలుగు",   "file": "data/te.json" },
+    { "code": "kn", "label": "ಕನ್ನಡ",    "file": "data/kn.json" },
+    { "code": "ta", "label": "தமிழ்",    "file": "data/ta.json" },
+    { "code": "hi", "label": "हिन्दी",    "file": "data/hi.json" }
+  ],
+  "categories": [
+    { "id": "microphone",   "icon": "assets/icons/microphone.svg" },
+    { "id": "loading",      "icon": "assets/icons/alert.svg" },
+    { "id": "onboarding",   "icon": "assets/icons/user-plus.svg" },
+    { "id": "display",      "icon": "assets/icons/monitor.svg" },
+    { "id": "connectivity", "icon": "assets/icons/wifi.svg" }
+  ],
+  "frequently_accessed": ["FAQ_001", "FAQ_006", "FAQ_007", "FAQ_002", "FAQ_004"]
+}
